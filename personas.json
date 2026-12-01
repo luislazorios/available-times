@@ -1,45 +1,10 @@
 {
   "personas": [
     {
-      "nombre": "Ashlyn Western",
-      "link": "https://calendar.app.google/YG3qmLBe2ZwDWBvb8",
-      "fecha": "2026-12-04",
-      "hora": "7:00pm",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
-    },
-    {
-      "nombre": "John Whiting",
-      "link": "https://calendar.app.google/KvSvKwPA3LotdHno9",
-      "fecha": "2026-12-07",
-      "hora": "1:30pm",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
-    },
-    {
       "nombre": "Jason Christensen",
       "link": "https://calendar.app.google/xeKWBqgr44j53NJWA",
       "fecha": "2026-12-07",
       "hora": "10:30pm",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
-    },
-    {
-      "nombre": "Nicole Remund",
-      "link": "https://calendar.app.google/CFuoMJt2rjBXqcheA",
-      "fecha": "2026-12-07",
-      "hora": "11:00am",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
-    },
-    {
-      "nombre": "Sister  Adams",
-      "link": "https://calendar.app.google/NEiv7Dt13qjKCSEz7",
-      "fecha": "2026-12-07",
-      "hora": "11:30am",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
-    },
-    {
-      "nombre": "Aaron Hill",
-      "link": "https://calendar.app.google/vcpjUTPyaiMb8Bhf8",
-      "fecha": "2026-12-07",
-      "hora": "2:30pm",
       "zona_horaria": "(GMT-05:00) Eastern Time - New York"
     },
     {
@@ -50,24 +15,234 @@
       "zona_horaria": "(GMT-05:00) Eastern Time - New York"
     },
     {
-      "nombre": "Nicholas Budd",
-      "link": "https://calendar.app.google/5LyLNo5vudFoaA1Y8",
-      "fecha": "2026-12-07",
-      "hora": "8:00pm",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
-    },
-    {
       "nombre": "Caroline Williams",
       "link": "https://calendar.app.google/TCiDiMBBP43wKLGa6",
       "fecha": "2026-12-07",
-      "hora": "8:30pm",
+      "hora": "9:30pm",
       "zona_horaria": "(GMT-05:00) Eastern Time - New York"
     },
     {
-      "nombre": "Erica Taney",
-      "link": "https://calendar.app.google/XwaZg3Z8KEPNVZye6",
-      "fecha": "2026-12-14",
+      "nombre": "Sister McDowell",
+      "link": "https://calendar.app.google/mtb96c5HkKwKVVrUA",
+      "fecha": "2026-12-08",
+      "hora": "1:00pm",
+      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
+    },
+    {
+      "nombre": "Stacy Woods",
+      "link": "https://calendar.app.google/7XCJrRLuJT122gqRA",
+      "fecha": "2026-12-08",
+      "hora": "1:00pm",
+      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
+    },
+    {
+      "nombre": "Wendy Grainger",
+      "link": "https://calendar.app.google/PB8BVSDvth5JsaZQ6",
+      "fecha": "2026-12-08",
+      "hora": "1:00pm",
+      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
+    },
+    {
+      "nombre": "Barbara Baugh",
+      "link": "https://calendar.app.google/KDw5BHCT92ipibXBA",
+      "fecha": "2026-12-08",
       "hora": "10:00am",
+      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
+    },
+    {
+      "nombre": "Laurie Atanasio",
+      "link": "https://calendar.app.google/N65bgafkQecdjuMN8",
+      "fecha": "2026-12-08",
+      "hora": "10:00am",
+      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
+    },
+    {
+      "nombre": "Teresa Walker",
+      "link": "https://calendar.app.google/io4LT8fvcCdeu3Lc7",
+      "fecha": "2026-12-08",
+      "hora": "10:15am",
+      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
+    },
+    {
+      "nombre": "Hailey Moore",
+      "link": "https://calendar.app.google/1RoyfLWc1Sy5iuFX6",
+      "fecha": "2026-12-08",
+      "hora": "10:30am",
+      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
+    },
+    {
+      "nombre": "Chris Allen",
+      "link": "https://calendar.app.google/LHjUV45vwfp1p7nR6",
+      "fecha": "2026-12-08",
+      "hora": "11:00am",
+      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
+    },
+    {
+      "nombre": "Gary Hall",
+      "link": "https://calendar.app.google/LYi6fxvB9T4Z8aV28",
+      "fecha": "2026-12-08",
+      "hora": "11:00am",
+      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
+    },
+    {
+      "nombre": "Ralph C Lewis",
+      "link": "https://calendar.app.google/sqWCwDL5AZtX6mf36",
+      "fecha": "2026-12-08",
+      "hora": "11:00am",
+      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
+    },
+    {
+      "nombre": "Bonnie Webber",
+      "link": "https://calendar.app.google/mhTN11LcQqkXAbDr8",
+      "fecha": "2026-12-08",
+      "hora": "11:30am",
+      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
+    },
+    {
+      "nombre": "Jeff Smith",
+      "link": "https://calendar.app.google/ZhwskFEZHHXoeNV27",
+      "fecha": "2026-12-08",
+      "hora": "11:30am",
+      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
+    },
+    {
+      "nombre": "Jenny Draper",
+      "link": "https://calendar.app.google/ThMYvw7yZJjsJdgGA",
+      "fecha": "2026-12-08",
+      "hora": "11:30am",
+      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
+    },
+    {
+      "nombre": "Luke Arnott",
+      "link": "https://calendar.app.google/xs7f7HA9azzcTv2VA",
+      "fecha": "2026-12-08",
+      "hora": "11:30am",
+      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
+    },
+    {
+      "nombre": "Suzanne Fullmer",
+      "link": "https://calendar.app.google/CFrfQinoQaq5anjC6",
+      "fecha": "2026-12-08",
+      "hora": "11:30am",
+      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
+    },
+    {
+      "nombre": "Ashlyn Western",
+      "link": "https://calendar.app.google/YG3qmLBe2ZwDWBvb8",
+      "fecha": "2026-12-08",
+      "hora": "12:00pm",
+      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
+    },
+    {
+      "nombre": "Elder Calvin Smith",
+      "link": "https://calendar.app.google/ZSoWs4NRDEgW7qDw9",
+      "fecha": "2026-12-08",
+      "hora": "12:00pm",
+      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
+    },
+    {
+      "nombre": "Sharon Elwell",
+      "link": "https://calendar.app.google/ZdMXTbXdimzvKWT66",
+      "fecha": "2026-12-08",
+      "hora": "12:00pm",
+      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
+    },
+    {
+      "nombre": "Rebecca Holmstrom",
+      "link": "https://calendar.app.google/vax5hyHGcS5gNNkc6",
+      "fecha": "2026-12-08",
+      "hora": "12:30pm",
+      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
+    },
+    {
+      "nombre": "Elder Mckeon",
+      "link": "https://calendar.app.google/FJV1FPretpkqwQT87",
+      "fecha": "2026-12-08",
+      "hora": "2:00pm",
+      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
+    },
+    {
+      "nombre": "Quinn Beames",
+      "link": "https://calendar.app.google/iqQ5AmkSCCFuMmYz7",
+      "fecha": "2026-12-08",
+      "hora": "2:00pm",
+      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
+    },
+    {
+      "nombre": "Sister Wright",
+      "link": "https://calendar.app.google/qb7qGDVd39K6ptQe8",
+      "fecha": "2026-12-08",
+      "hora": "2:00pm",
+      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
+    },
+    {
+      "nombre": "Alyse Collins",
+      "link": "https://calendar.app.google/oDT1xUvxXpCzefTEA",
+      "fecha": "2026-12-08",
+      "hora": "5:00pm",
+      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
+    },
+    {
+      "nombre": "Amelia Dahle",
+      "link": "https://calendar.app.google/fER4Y9fmgdfsKmcN9",
+      "fecha": "2026-12-08",
+      "hora": "5:30pm",
+      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
+    },
+    {
+      "nombre": "Randy Crisler",
+      "link": "https://calendar.app.google/j3cgYjBUpBZNaeYPA",
+      "fecha": "2026-12-08",
+      "hora": "6:00pm",
+      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
+    },
+    {
+      "nombre": "Jacobie Hoopes",
+      "link": "https://calendar.app.google/fwQZgcHRku3mqMVJA",
+      "fecha": "2026-12-08",
+      "hora": "8:00am",
+      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
+    },
+    {
+      "nombre": "Cindy Harrison",
+      "link": "https://calendar.app.google/57Se2EXwwXbRKdji7",
+      "fecha": "2026-12-08",
+      "hora": "9:00am",
+      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
+    },
+    {
+      "nombre": "Elder Sungalu",
+      "link": "https://calendar.app.google/RFCXvjNaT11udhfKA",
+      "fecha": "2026-12-08",
+      "hora": "9:00am",
+      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
+    },
+    {
+      "nombre": "Jonah Settle",
+      "link": "https://calendar.app.google/sFpA6XVj8tZhpt7o7",
+      "fecha": "2026-12-08",
+      "hora": "9:00am",
+      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
+    },
+    {
+      "nombre": "Lisa Carver",
+      "link": "https://calendar.app.google/9wYeG2vk5VGdHuUr6",
+      "fecha": "2026-12-08",
+      "hora": "9:00am",
+      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
+    },
+    {
+      "nombre": "Sister Worthington",
+      "link": "https://calendar.app.google/b2kbmBXjXN4sMwYMA",
+      "fecha": "2026-12-08",
+      "hora": "9:00am",
+      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
+    },
+    {
+      "nombre": "Amy Zinn",
+      "link": "https://calendar.app.google/UPKNnG3XgEhyon4X6",
+      "fecha": "2026-12-08",
+      "hora": "9:30am",
       "zona_horaria": "(GMT-05:00) Eastern Time - New York"
     },
     {
@@ -75,13 +250,6 @@
       "link": "https://calendar.app.google/X7uy51QRjHRUWD4w6",
       "fecha": "2026-12-14",
       "hora": "11:30am",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
-    },
-    {
-      "nombre": "Richard Young",
-      "link": "https://calendar.app.google/FYpw1eBANsM8Xi7UA",
-      "fecha": "2026-12-14",
-      "hora": "3:45pm",
       "zona_horaria": "(GMT-05:00) Eastern Time - New York"
     },
     {
@@ -109,14 +277,7 @@
       "nombre": "Johnny Johnson",
       "link": "https://calendar.app.google/Wg6Svz6GibqFkqdk9",
       "fecha": "2026-12-28",
-      "hora": "7:30am",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
-    },
-    {
-      "nombre": "MJ Jouttenus",
-      "link": "https://calendar.app.google/xeJEbTe5JSjJkxCG7",
-      "fecha": "2027-01-08",
-      "hora": "11:00am",
+      "hora": "8:00am",
       "zona_horaria": "(GMT-05:00) Eastern Time - New York"
     },
     {
@@ -125,10 +286,17 @@
       "fecha": "2027-01-12",
       "hora": "3:00pm",
       "zona_horaria": "(GMT-05:00) Eastern Time - New York"
+    },
+    {
+      "nombre": "MJ Jouttenus",
+      "link": "https://calendar.app.google/xeJEbTe5JSjJkxCG7",
+      "fecha": "2027-01-29",
+      "hora": "11:00am",
+      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
     }
   ],
   "revisados": 190,
-  "total_disponibles": 18,
+  "total_disponibles": 42,
   "detalle": [
     {
       "nombre": "Emma Peterson",
@@ -178,20 +346,20 @@
     {
       "nombre": "Wendy Grainger",
       "link": "https://calendar.app.google/PB8BVSDvth5JsaZQ6",
+      "tiene_cita": true,
+      "fecha": "2026-12-08",
+      "hora": "1:00pm",
+      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "motivo": "Primera hora confirmada"
+    },
+    {
+      "nombre": "Nicholas Budd",
+      "link": "https://calendar.app.google/5LyLNo5vudFoaA1Y8",
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
       "zona_horaria": "(GMT-05:00) Eastern Time - New York",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
-    },
-    {
-      "nombre": "Nicholas Budd",
-      "link": "https://calendar.app.google/5LyLNo5vudFoaA1Y8",
-      "tiene_cita": true,
-      "fecha": "2026-12-07",
-      "hora": "8:00pm",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
-      "motivo": "Primera hora confirmada"
     },
     {
       "nombre": "Annie Porter",
@@ -232,11 +400,11 @@
     {
       "nombre": "Chris Allen",
       "link": "https://calendar.app.google/LHjUV45vwfp1p7nR6",
-      "tiene_cita": false,
-      "fecha": null,
-      "hora": null,
+      "tiene_cita": true,
+      "fecha": "2026-12-08",
+      "hora": "11:00am",
       "zona_horaria": "(GMT-05:00) Eastern Time - New York",
-      "motivo": "No se encontraron horarios en los próximos meses revisados"
+      "motivo": "Primera hora confirmada"
     },
     {
       "nombre": "Brenley Burton",
@@ -268,11 +436,11 @@
     {
       "nombre": "Stacy Woods",
       "link": "https://calendar.app.google/7XCJrRLuJT122gqRA",
-      "tiene_cita": false,
-      "fecha": null,
-      "hora": null,
+      "tiene_cita": true,
+      "fecha": "2026-12-08",
+      "hora": "1:00pm",
       "zona_horaria": "(GMT-05:00) Eastern Time - New York",
-      "motivo": "No se encontraron horarios en los próximos meses revisados"
+      "motivo": "Primera hora confirmada"
     },
     {
       "nombre": "Charisse",
@@ -349,29 +517,29 @@
     {
       "nombre": "Amy Zinn",
       "link": "https://calendar.app.google/UPKNnG3XgEhyon4X6",
-      "tiene_cita": false,
-      "fecha": null,
-      "hora": null,
+      "tiene_cita": true,
+      "fecha": "2026-12-08",
+      "hora": "9:30am",
       "zona_horaria": "(GMT-05:00) Eastern Time - New York",
-      "motivo": "No se encontraron horarios en los próximos meses revisados"
+      "motivo": "Primera hora confirmada"
     },
     {
       "nombre": "Sister Wright",
       "link": "https://calendar.app.google/qb7qGDVd39K6ptQe8",
+      "tiene_cita": true,
+      "fecha": "2026-12-08",
+      "hora": "2:00pm",
+      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "motivo": "Primera hora confirmada"
+    },
+    {
+      "nombre": "Nicole Remund",
+      "link": "https://calendar.app.google/CFuoMJt2rjBXqcheA",
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
       "zona_horaria": "(GMT-05:00) Eastern Time - New York",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
-    },
-    {
-      "nombre": "Nicole Remund",
-      "link": "https://calendar.app.google/CFuoMJt2rjBXqcheA",
-      "tiene_cita": true,
-      "fecha": "2026-12-07",
-      "hora": "11:00am",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
-      "motivo": "Primera hora confirmada"
     },
     {
       "nombre": "Claire Long",
@@ -502,11 +670,11 @@
     {
       "nombre": "Elder Calvin Smith",
       "link": "https://calendar.app.google/ZSoWs4NRDEgW7qDw9",
-      "tiene_cita": false,
-      "fecha": null,
-      "hora": null,
+      "tiene_cita": true,
+      "fecha": "2026-12-08",
+      "hora": "12:00pm",
       "zona_horaria": "(GMT-05:00) Eastern Time - New York",
-      "motivo": "No se encontraron horarios en los próximos meses revisados"
+      "motivo": "Primera hora confirmada"
     },
     {
       "nombre": "Kate Pratt",
@@ -520,11 +688,11 @@
     {
       "nombre": "Cindy Harrison",
       "link": "https://calendar.app.google/57Se2EXwwXbRKdji7",
-      "tiene_cita": false,
-      "fecha": null,
-      "hora": null,
+      "tiene_cita": true,
+      "fecha": "2026-12-08",
+      "hora": "9:00am",
       "zona_horaria": "(GMT-05:00) Eastern Time - New York",
-      "motivo": "No se encontraron horarios en los próximos meses revisados"
+      "motivo": "Primera hora confirmada"
     },
     {
       "nombre": "Raegan Monson",
@@ -547,11 +715,11 @@
     {
       "nombre": "Sister  Adams",
       "link": "https://calendar.app.google/NEiv7Dt13qjKCSEz7",
-      "tiene_cita": true,
-      "fecha": "2026-12-07",
-      "hora": "11:30am",
+      "tiene_cita": false,
+      "fecha": null,
+      "hora": null,
       "zona_horaria": "(GMT-05:00) Eastern Time - New York",
-      "motivo": "Primera hora confirmada"
+      "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "Sister Raskey",
@@ -611,7 +779,7 @@
       "nombre": "MJ Jouttenus",
       "link": "https://calendar.app.google/xeJEbTe5JSjJkxCG7",
       "tiene_cita": true,
-      "fecha": "2027-01-08",
+      "fecha": "2027-01-29",
       "hora": "11:00am",
       "zona_horaria": "(GMT-05:00) Eastern Time - New York",
       "motivo": "Primera hora confirmada"
@@ -637,11 +805,11 @@
     {
       "nombre": "Gary Hall",
       "link": "https://calendar.app.google/LYi6fxvB9T4Z8aV28",
-      "tiene_cita": false,
-      "fecha": null,
-      "hora": null,
+      "tiene_cita": true,
+      "fecha": "2026-12-08",
+      "hora": "11:00am",
       "zona_horaria": "(GMT-05:00) Eastern Time - New York",
-      "motivo": "No se encontraron horarios en los próximos meses revisados"
+      "motivo": "Primera hora confirmada"
     },
     {
       "nombre": "Kim Wheeler",
@@ -684,7 +852,7 @@
       "link": "https://calendar.app.google/TCiDiMBBP43wKLGa6",
       "tiene_cita": true,
       "fecha": "2026-12-07",
-      "hora": "8:30pm",
+      "hora": "9:30pm",
       "zona_horaria": "(GMT-05:00) Eastern Time - New York",
       "motivo": "Primera hora confirmada"
     },
@@ -709,20 +877,20 @@
     {
       "nombre": "Randy Crisler",
       "link": "https://calendar.app.google/j3cgYjBUpBZNaeYPA",
-      "tiene_cita": false,
-      "fecha": null,
-      "hora": null,
+      "tiene_cita": true,
+      "fecha": "2026-12-08",
+      "hora": "6:00pm",
       "zona_horaria": "(GMT-05:00) Eastern Time - New York",
-      "motivo": "No se encontraron horarios en los próximos meses revisados"
+      "motivo": "Primera hora confirmada"
     },
     {
       "nombre": "Sharon Elwell",
       "link": "https://calendar.app.google/ZdMXTbXdimzvKWT66",
-      "tiene_cita": false,
-      "fecha": null,
-      "hora": null,
+      "tiene_cita": true,
+      "fecha": "2026-12-08",
+      "hora": "12:00pm",
       "zona_horaria": "(GMT-05:00) Eastern Time - New York",
-      "motivo": "No se encontraron horarios en los próximos meses revisados"
+      "motivo": "Primera hora confirmada"
     },
     {
       "nombre": "John Burgon",
@@ -790,11 +958,11 @@
     {
       "nombre": "Quinn Beames",
       "link": "https://calendar.app.google/iqQ5AmkSCCFuMmYz7",
-      "tiene_cita": false,
-      "fecha": null,
-      "hora": null,
+      "tiene_cita": true,
+      "fecha": "2026-12-08",
+      "hora": "2:00pm",
       "zona_horaria": "(GMT-05:00) Eastern Time - New York",
-      "motivo": "No se encontraron horarios en los próximos meses revisados"
+      "motivo": "Primera hora confirmada"
     },
     {
       "nombre": "Donna Cardon",
@@ -808,11 +976,11 @@
     {
       "nombre": "Amelia Dahle",
       "link": "https://calendar.app.google/fER4Y9fmgdfsKmcN9",
-      "tiene_cita": false,
-      "fecha": null,
-      "hora": null,
+      "tiene_cita": true,
+      "fecha": "2026-12-08",
+      "hora": "5:30pm",
       "zona_horaria": "(GMT-05:00) Eastern Time - New York",
-      "motivo": "No se encontraron horarios en los próximos meses revisados"
+      "motivo": "Primera hora confirmada"
     },
     {
       "nombre": "Maria Kommers",
@@ -1033,11 +1201,11 @@
     {
       "nombre": "Elder Sungalu",
       "link": "https://calendar.app.google/RFCXvjNaT11udhfKA",
-      "tiene_cita": false,
-      "fecha": null,
-      "hora": null,
+      "tiene_cita": true,
+      "fecha": "2026-12-08",
+      "hora": "9:00am",
       "zona_horaria": "(GMT-05:00) Eastern Time - New York",
-      "motivo": "No se encontraron horarios en los próximos meses revisados"
+      "motivo": "Primera hora confirmada"
     },
     {
       "nombre": "Leslie Thomas",
@@ -1078,29 +1246,29 @@
     {
       "nombre": "Hailey Moore",
       "link": "https://calendar.app.google/1RoyfLWc1Sy5iuFX6",
-      "tiene_cita": false,
-      "fecha": null,
-      "hora": null,
+      "tiene_cita": true,
+      "fecha": "2026-12-08",
+      "hora": "10:30am",
       "zona_horaria": "(GMT-05:00) Eastern Time - New York",
-      "motivo": "No se encontraron horarios en los próximos meses revisados"
+      "motivo": "Primera hora confirmada"
     },
     {
       "nombre": "Suzanne Fullmer",
       "link": "https://calendar.app.google/CFrfQinoQaq5anjC6",
-      "tiene_cita": false,
-      "fecha": null,
-      "hora": null,
+      "tiene_cita": true,
+      "fecha": "2026-12-08",
+      "hora": "11:30am",
       "zona_horaria": "(GMT-05:00) Eastern Time - New York",
-      "motivo": "No se encontraron horarios en los próximos meses revisados"
+      "motivo": "Primera hora confirmada"
     },
     {
       "nombre": "Bonnie Webber",
       "link": "https://calendar.app.google/mhTN11LcQqkXAbDr8",
-      "tiene_cita": false,
-      "fecha": null,
-      "hora": null,
+      "tiene_cita": true,
+      "fecha": "2026-12-08",
+      "hora": "11:30am",
       "zona_horaria": "(GMT-05:00) Eastern Time - New York",
-      "motivo": "No se encontraron horarios en los próximos meses revisados"
+      "motivo": "Primera hora confirmada"
     },
     {
       "nombre": "Elizabeth Astle",
@@ -1123,11 +1291,11 @@
     {
       "nombre": "Jonah Settle",
       "link": "https://calendar.app.google/sFpA6XVj8tZhpt7o7",
-      "tiene_cita": false,
-      "fecha": null,
-      "hora": null,
+      "tiene_cita": true,
+      "fecha": "2026-12-08",
+      "hora": "9:00am",
       "zona_horaria": "(GMT-05:00) Eastern Time - New York",
-      "motivo": "No se encontraron horarios en los próximos meses revisados"
+      "motivo": "Primera hora confirmada"
     },
     {
       "nombre": "Ethan Altamirano",
@@ -1171,17 +1339,17 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
-      "motivo": "No se encontraron horarios en los próximos meses revisados"
+      "zona_horaria": "Zona horaria no indicada",
+      "motivo": "No se pudo leer el mes del calendario"
     },
     {
       "nombre": "Aaron Hill",
       "link": "https://calendar.app.google/vcpjUTPyaiMb8Bhf8",
-      "tiene_cita": true,
-      "fecha": "2026-12-07",
-      "hora": "2:30pm",
+      "tiene_cita": false,
+      "fecha": null,
+      "hora": null,
       "zona_horaria": "(GMT-05:00) Eastern Time - New York",
-      "motivo": "Primera hora confirmada"
+      "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "Allison Fullmer",
@@ -1195,11 +1363,11 @@
     {
       "nombre": "Sister Worthington",
       "link": "https://calendar.app.google/b2kbmBXjXN4sMwYMA",
-      "tiene_cita": false,
-      "fecha": null,
-      "hora": null,
+      "tiene_cita": true,
+      "fecha": "2026-12-08",
+      "hora": "9:00am",
       "zona_horaria": "(GMT-05:00) Eastern Time - New York",
-      "motivo": "No se encontraron horarios en los próximos meses revisados"
+      "motivo": "Primera hora confirmada"
     },
     {
       "nombre": "Elder Sherwood",
@@ -1222,11 +1390,11 @@
     {
       "nombre": "Lisa Carver",
       "link": "https://calendar.app.google/9wYeG2vk5VGdHuUr6",
-      "tiene_cita": false,
-      "fecha": null,
-      "hora": null,
+      "tiene_cita": true,
+      "fecha": "2026-12-08",
+      "hora": "9:00am",
       "zona_horaria": "(GMT-05:00) Eastern Time - New York",
-      "motivo": "No se encontraron horarios en los próximos meses revisados"
+      "motivo": "Primera hora confirmada"
     },
     {
       "nombre": "Connor Foutz",
@@ -1240,18 +1408,18 @@
     {
       "nombre": "John Whiting",
       "link": "https://calendar.app.google/KvSvKwPA3LotdHno9",
-      "tiene_cita": true,
-      "fecha": "2026-12-07",
-      "hora": "1:30pm",
+      "tiene_cita": false,
+      "fecha": null,
+      "hora": null,
       "zona_horaria": "(GMT-05:00) Eastern Time - New York",
-      "motivo": "Primera hora confirmada"
+      "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "Ashlyn Western",
       "link": "https://calendar.app.google/YG3qmLBe2ZwDWBvb8",
       "tiene_cita": true,
-      "fecha": "2026-12-04",
-      "hora": "7:00pm",
+      "fecha": "2026-12-08",
+      "hora": "12:00pm",
       "zona_horaria": "(GMT-05:00) Eastern Time - New York",
       "motivo": "Primera hora confirmada"
     },
@@ -1321,11 +1489,11 @@
     {
       "nombre": "Sister McDowell",
       "link": "https://calendar.app.google/mtb96c5HkKwKVVrUA",
-      "tiene_cita": false,
-      "fecha": null,
-      "hora": null,
+      "tiene_cita": true,
+      "fecha": "2026-12-08",
+      "hora": "1:00pm",
       "zona_horaria": "(GMT-05:00) Eastern Time - New York",
-      "motivo": "No se encontraron horarios en los próximos meses revisados"
+      "motivo": "Primera hora confirmada"
     },
     {
       "nombre": "Cheryl Rosenberg",
@@ -1339,11 +1507,11 @@
     {
       "nombre": "Alyse Collins",
       "link": "https://calendar.app.google/oDT1xUvxXpCzefTEA",
-      "tiene_cita": false,
-      "fecha": null,
-      "hora": null,
+      "tiene_cita": true,
+      "fecha": "2026-12-08",
+      "hora": "5:00pm",
       "zona_horaria": "(GMT-05:00) Eastern Time - New York",
-      "motivo": "No se encontraron horarios en los próximos meses revisados"
+      "motivo": "Primera hora confirmada"
     },
     {
       "nombre": "Justin Ware",
@@ -1357,11 +1525,11 @@
     {
       "nombre": "Richard Young",
       "link": "https://calendar.app.google/FYpw1eBANsM8Xi7UA",
-      "tiene_cita": true,
-      "fecha": "2026-12-14",
-      "hora": "3:45pm",
+      "tiene_cita": false,
+      "fecha": null,
+      "hora": null,
       "zona_horaria": "(GMT-05:00) Eastern Time - New York",
-      "motivo": "Primera hora confirmada"
+      "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "Sister Williamson",
@@ -1447,18 +1615,18 @@
     {
       "nombre": "Teresa Walker",
       "link": "https://calendar.app.google/io4LT8fvcCdeu3Lc7",
-      "tiene_cita": false,
-      "fecha": null,
-      "hora": null,
+      "tiene_cita": true,
+      "fecha": "2026-12-08",
+      "hora": "10:15am",
       "zona_horaria": "(GMT-05:00) Eastern Time - New York",
-      "motivo": "No se encontraron horarios en los próximos meses revisados"
+      "motivo": "Primera hora confirmada"
     },
     {
       "nombre": "Johnny Johnson",
       "link": "https://calendar.app.google/Wg6Svz6GibqFkqdk9",
       "tiene_cita": true,
       "fecha": "2026-12-28",
-      "hora": "7:30am",
+      "hora": "8:00am",
       "zona_horaria": "(GMT-05:00) Eastern Time - New York",
       "motivo": "Primera hora confirmada"
     },
@@ -1492,11 +1660,11 @@
     {
       "nombre": "Laurie Atanasio",
       "link": "https://calendar.app.google/N65bgafkQecdjuMN8",
-      "tiene_cita": false,
-      "fecha": null,
-      "hora": null,
+      "tiene_cita": true,
+      "fecha": "2026-12-08",
+      "hora": "10:00am",
       "zona_horaria": "(GMT-05:00) Eastern Time - New York",
-      "motivo": "No se encontraron horarios en los próximos meses revisados"
+      "motivo": "Primera hora confirmada"
     },
     {
       "nombre": "Tony Martinez",
@@ -1555,11 +1723,11 @@
     {
       "nombre": "Rebecca Holmstrom",
       "link": "https://calendar.app.google/vax5hyHGcS5gNNkc6",
-      "tiene_cita": false,
-      "fecha": null,
-      "hora": null,
+      "tiene_cita": true,
+      "fecha": "2026-12-08",
+      "hora": "12:30pm",
       "zona_horaria": "(GMT-05:00) Eastern Time - New York",
-      "motivo": "No se encontraron horarios en los próximos meses revisados"
+      "motivo": "Primera hora confirmada"
     },
     {
       "nombre": "Sarah Idiart",
@@ -1618,20 +1786,20 @@
     {
       "nombre": "Elder Mckeon",
       "link": "https://calendar.app.google/FJV1FPretpkqwQT87",
-      "tiene_cita": false,
-      "fecha": null,
-      "hora": null,
+      "tiene_cita": true,
+      "fecha": "2026-12-08",
+      "hora": "2:00pm",
       "zona_horaria": "(GMT-05:00) Eastern Time - New York",
-      "motivo": "No se encontraron horarios en los próximos meses revisados"
+      "motivo": "Primera hora confirmada"
     },
     {
       "nombre": "Ralph C Lewis",
       "link": "https://calendar.app.google/sqWCwDL5AZtX6mf36",
-      "tiene_cita": false,
-      "fecha": null,
-      "hora": null,
+      "tiene_cita": true,
+      "fecha": "2026-12-08",
+      "hora": "11:00am",
       "zona_horaria": "(GMT-05:00) Eastern Time - New York",
-      "motivo": "No se encontraron horarios en los próximos meses revisados"
+      "motivo": "Primera hora confirmada"
     },
     {
       "nombre": "katherine Baxter",
@@ -1681,20 +1849,20 @@
     {
       "nombre": "Erica Taney",
       "link": "https://calendar.app.google/XwaZg3Z8KEPNVZye6",
-      "tiene_cita": true,
-      "fecha": "2026-12-14",
-      "hora": "10:00am",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
-      "motivo": "Primera hora confirmada"
-    },
-    {
-      "nombre": "Jacobie Hoopes",
-      "link": "https://calendar.app.google/fwQZgcHRku3mqMVJA",
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
       "zona_horaria": "(GMT-05:00) Eastern Time - New York",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
+    },
+    {
+      "nombre": "Jacobie Hoopes",
+      "link": "https://calendar.app.google/fwQZgcHRku3mqMVJA",
+      "tiene_cita": true,
+      "fecha": "2026-12-08",
+      "hora": "8:00am",
+      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "motivo": "Primera hora confirmada"
     },
     {
       "nombre": "Sister Thompson",
@@ -1726,11 +1894,11 @@
     {
       "nombre": "Jeff Smith",
       "link": "https://calendar.app.google/ZhwskFEZHHXoeNV27",
-      "tiene_cita": false,
-      "fecha": null,
-      "hora": null,
+      "tiene_cita": true,
+      "fecha": "2026-12-08",
+      "hora": "11:30am",
       "zona_horaria": "(GMT-05:00) Eastern Time - New York",
-      "motivo": "No se encontraron horarios en los próximos meses revisados"
+      "motivo": "Primera hora confirmada"
     },
     {
       "nombre": "Elder Harris",
@@ -1780,20 +1948,20 @@
     {
       "nombre": "Jenny Draper",
       "link": "https://calendar.app.google/ThMYvw7yZJjsJdgGA",
-      "tiene_cita": false,
-      "fecha": null,
-      "hora": null,
+      "tiene_cita": true,
+      "fecha": "2026-12-08",
+      "hora": "11:30am",
       "zona_horaria": "(GMT-05:00) Eastern Time - New York",
-      "motivo": "No se encontraron horarios en los próximos meses revisados"
+      "motivo": "Primera hora confirmada"
     },
     {
       "nombre": "Luke Arnott",
       "link": "https://calendar.app.google/xs7f7HA9azzcTv2VA",
-      "tiene_cita": false,
-      "fecha": null,
-      "hora": null,
+      "tiene_cita": true,
+      "fecha": "2026-12-08",
+      "hora": "11:30am",
       "zona_horaria": "(GMT-05:00) Eastern Time - New York",
-      "motivo": "No se encontraron horarios en los próximos meses revisados"
+      "motivo": "Primera hora confirmada"
     },
     {
       "nombre": "Jean Muir",
@@ -1807,11 +1975,11 @@
     {
       "nombre": "Barbara Baugh",
       "link": "https://calendar.app.google/KDw5BHCT92ipibXBA",
-      "tiene_cita": false,
-      "fecha": null,
-      "hora": null,
+      "tiene_cita": true,
+      "fecha": "2026-12-08",
+      "hora": "10:00am",
       "zona_horaria": "(GMT-05:00) Eastern Time - New York",
-      "motivo": "No se encontraron horarios en los próximos meses revisados"
+      "motivo": "Primera hora confirmada"
     },
     {
       "nombre": "Ryan LeMasters",
@@ -1841,5 +2009,5 @@
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     }
   ],
-  "actualizado": "2026-11-30T22:36:29.364Z"
+  "actualizado": "2026-12-01T11:23:43.810Z"
 }
