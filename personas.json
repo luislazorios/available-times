@@ -4,21 +4,7 @@
       "nombre": "Justin Ware",
       "link": "https://calendar.app.google/kHFaBcsvrbbJSzhs9",
       "fecha": "2026-12-15",
-      "hora": "12:00pm",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
-    },
-    {
-      "nombre": "Kate Brown",
-      "link": "https://calendar.app.google/KYdaq1zggRdfyrBx8",
-      "fecha": "2026-12-15",
-      "hora": "2:30pm",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
-    },
-    {
-      "nombre": "Ashlyn Western",
-      "link": "https://calendar.app.google/YG3qmLBe2ZwDWBvb8",
-      "fecha": "2026-12-15",
-      "hora": "3:00pm",
+      "hora": "12:30pm",
       "zona_horaria": "(GMT-05:00) Eastern Time - New York"
     },
     {
@@ -29,24 +15,10 @@
       "zona_horaria": "(GMT-05:00) Eastern Time - New York"
     },
     {
-      "nombre": "Barbara Martin",
-      "link": "https://calendar.app.google/gLE3maqTmjmfXNUAA",
-      "fecha": "2026-12-16",
-      "hora": "1:00pm",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
-    },
-    {
       "nombre": "Leslie Thomas",
       "link": "https://calendar.app.google/MDyu8RSTrG9Vtg4w6",
       "fecha": "2026-12-16",
       "hora": "1:00pm",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
-    },
-    {
-      "nombre": "John Burgon",
-      "link": "https://calendar.app.google/gTurUDniTKwaxvEr9",
-      "fecha": "2026-12-16",
-      "hora": "1:45pm",
       "zona_horaria": "(GMT-05:00) Eastern Time - New York"
     },
     {
@@ -85,10 +57,24 @@
       "zona_horaria": "(GMT-05:00) Eastern Time - New York"
     },
     {
+      "nombre": "Sharon Elwell",
+      "link": "https://calendar.app.google/ZdMXTbXdimzvKWT66",
+      "fecha": "2026-12-16",
+      "hora": "12:00pm",
+      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
+    },
+    {
       "nombre": "Sister Clark",
       "link": "https://calendar.app.google/4so8BR62KznpWNN97",
       "fecha": "2026-12-16",
       "hora": "12:00pm",
+      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
+    },
+    {
+      "nombre": "Ashlyn Western",
+      "link": "https://calendar.app.google/YG3qmLBe2ZwDWBvb8",
+      "fecha": "2026-12-16",
+      "hora": "12:30pm",
       "zona_horaria": "(GMT-05:00) Eastern Time - New York"
     },
     {
@@ -103,6 +89,13 @@
       "link": "https://calendar.app.google/KsVT2uLz1uZpsXXG6",
       "fecha": "2026-12-16",
       "hora": "12:30pm",
+      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
+    },
+    {
+      "nombre": "Barbara Martin",
+      "link": "https://calendar.app.google/gLE3maqTmjmfXNUAA",
+      "fecha": "2026-12-16",
+      "hora": "2:00pm",
       "zona_horaria": "(GMT-05:00) Eastern Time - New York"
     },
     {
@@ -141,13 +134,6 @@
       "zona_horaria": "(GMT-05:00) Eastern Time - New York"
     },
     {
-      "nombre": "Nicholas Budd",
-      "link": "https://calendar.app.google/5LyLNo5vudFoaA1Y8",
-      "fecha": "2026-12-16",
-      "hora": "8:00pm",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
-    },
-    {
       "nombre": "Amy Chappell",
       "link": "https://calendar.app.google/AaGcALZuoVsUJFNFA",
       "fecha": "2026-12-17",
@@ -157,13 +143,6 @@
     {
       "nombre": "Jennifer Tyler",
       "link": "https://calendar.app.google/VECBD1Zrb6BT9x7w8",
-      "fecha": "2026-12-17",
-      "hora": "1:00pm",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
-    },
-    {
-      "nombre": "Sharon Elwell",
-      "link": "https://calendar.app.google/ZdMXTbXdimzvKWT66",
       "fecha": "2026-12-17",
       "hora": "1:00pm",
       "zona_horaria": "(GMT-05:00) Eastern Time - New York"
@@ -274,20 +253,6 @@
       "zona_horaria": "(GMT-05:00) Eastern Time - New York"
     },
     {
-      "nombre": "Jamison Gillies",
-      "link": "https://calendar.app.google/mxdLDJqRknttRUkJ8",
-      "fecha": "2026-12-17",
-      "hora": "9:00am",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
-    },
-    {
-      "nombre": "Theresa Sexton",
-      "link": "https://calendar.app.google/1v4nBusWqi8xBiDTA",
-      "fecha": "2026-12-17",
-      "hora": "9:00am",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
-    },
-    {
       "nombre": "Cindy Harrison",
       "link": "https://calendar.app.google/57Se2EXwwXbRKdji7",
       "fecha": "2026-12-17",
@@ -295,8 +260,22 @@
       "zona_horaria": "(GMT-05:00) Eastern Time - New York"
     },
     {
+      "nombre": "Jamison Gillies",
+      "link": "https://calendar.app.google/mxdLDJqRknttRUkJ8",
+      "fecha": "2026-12-17",
+      "hora": "9:30am",
+      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
+    },
+    {
       "nombre": "Lauryn Spilsbury",
       "link": "https://calendar.app.google/Npc6G9D1y7N6Q7h98",
+      "fecha": "2026-12-17",
+      "hora": "9:30am",
+      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
+    },
+    {
+      "nombre": "Theresa Sexton",
+      "link": "https://calendar.app.google/1v4nBusWqi8xBiDTA",
       "fecha": "2026-12-17",
       "hora": "9:30am",
       "zona_horaria": "(GMT-05:00) Eastern Time - New York"
@@ -424,7 +403,7 @@
       "nombre": "Jacob Nelson",
       "link": "https://calendar.app.google/TKaTenAceJ2prd596",
       "fecha": "2026-12-18",
-      "hora": "4:30pm",
+      "hora": "5:00pm",
       "zona_horaria": "(GMT-05:00) Eastern Time - New York"
     },
     {
@@ -470,6 +449,13 @@
       "zona_horaria": "(GMT-05:00) Eastern Time - New York"
     },
     {
+      "nombre": "Lucy Todd",
+      "link": "https://calendar.app.google/w2dpBL5ZbsmJSjPj7",
+      "fecha": "2026-12-19",
+      "hora": "1:00pm",
+      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
+    },
+    {
       "nombre": "Sister McDowell",
       "link": "https://calendar.app.google/mtb96c5HkKwKVVrUA",
       "fecha": "2026-12-19",
@@ -477,24 +463,17 @@
       "zona_horaria": "(GMT-05:00) Eastern Time - New York"
     },
     {
+      "nombre": "Sister Olson",
+      "link": "https://calendar.app.google/fxDEXHAneuw8HYg86",
+      "fecha": "2026-12-19",
+      "hora": "1:33pm",
+      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
+    },
+    {
       "nombre": "Brennan Burnett",
       "link": "https://calendar.app.google/XTfaBphLHmmNmhd19",
       "fecha": "2026-12-19",
       "hora": "10:00am",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
-    },
-    {
-      "nombre": "Sister Olson",
-      "link": "https://calendar.app.google/fxDEXHAneuw8HYg86",
-      "fecha": "2026-12-19",
-      "hora": "12:00pm",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
-    },
-    {
-      "nombre": "Lucy Todd",
-      "link": "https://calendar.app.google/w2dpBL5ZbsmJSjPj7",
-      "fecha": "2026-12-19",
-      "hora": "12:30pm",
       "zona_horaria": "(GMT-05:00) Eastern Time - New York"
     },
     {
@@ -509,6 +488,27 @@
       "link": "https://calendar.app.google/j3cgYjBUpBZNaeYPA",
       "fecha": "2026-12-19",
       "hora": "9:00am",
+      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
+    },
+    {
+      "nombre": "Anne Marie Coleman",
+      "link": "https://calendar.app.google/ebCz8881VqGQi5Ty8",
+      "fecha": "2026-12-20",
+      "hora": "10:30am",
+      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
+    },
+    {
+      "nombre": "Eric Conover",
+      "link": "https://calendar.app.google/9kHjar6JL5HYyATm8",
+      "fecha": "2026-12-20",
+      "hora": "3:00pm",
+      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
+    },
+    {
+      "nombre": "Dane Struve",
+      "link": "https://calendar.app.google/4m33cMynev2zQ8Dg9",
+      "fecha": "2026-12-20",
+      "hora": "5:00pm",
       "zona_horaria": "(GMT-05:00) Eastern Time - New York"
     },
     {
@@ -619,7 +619,7 @@
       "link": "https://calendar.app.google/1v4nBusWqi8xBiDTA",
       "tiene_cita": true,
       "fecha": "2026-12-17",
-      "hora": "9:00am",
+      "hora": "9:30am",
       "zona_horaria": "(GMT-05:00) Eastern Time - New York",
       "motivo": "Primera hora confirmada"
     },
@@ -635,11 +635,11 @@
     {
       "nombre": "Nicholas Budd",
       "link": "https://calendar.app.google/5LyLNo5vudFoaA1Y8",
-      "tiene_cita": true,
-      "fecha": "2026-12-16",
-      "hora": "8:00pm",
+      "tiene_cita": false,
+      "fecha": null,
+      "hora": null,
       "zona_horaria": "(GMT-05:00) Eastern Time - New York",
-      "motivo": "Primera hora confirmada"
+      "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "Annie Porter",
@@ -664,7 +664,7 @@
       "link": "https://calendar.app.google/TKaTenAceJ2prd596",
       "tiene_cita": true,
       "fecha": "2026-12-18",
-      "hora": "4:30pm",
+      "hora": "5:00pm",
       "zona_horaria": "(GMT-05:00) Eastern Time - New York",
       "motivo": "Primera hora confirmada"
     },
@@ -851,11 +851,11 @@
     {
       "nombre": "Eric Conover",
       "link": "https://calendar.app.google/9kHjar6JL5HYyATm8",
-      "tiene_cita": false,
-      "fecha": null,
-      "hora": null,
+      "tiene_cita": true,
+      "fecha": "2026-12-20",
+      "hora": "3:00pm",
       "zona_horaria": "(GMT-05:00) Eastern Time - New York",
-      "motivo": "No se encontraron horarios en los próximos meses revisados"
+      "motivo": "Primera hora confirmada"
     },
     {
       "nombre": "Tana Grames",
@@ -932,11 +932,11 @@
     {
       "nombre": "Dane Struve",
       "link": "https://calendar.app.google/4m33cMynev2zQ8Dg9",
-      "tiene_cita": false,
-      "fecha": null,
-      "hora": null,
+      "tiene_cita": true,
+      "fecha": "2026-12-20",
+      "hora": "5:00pm",
       "zona_horaria": "(GMT-05:00) Eastern Time - New York",
-      "motivo": "No se encontraron horarios en los próximos meses revisados"
+      "motivo": "Primera hora confirmada"
     },
     {
       "nombre": "Sister Whitney Morgan",
@@ -1176,19 +1176,19 @@
       "nombre": "Sharon Elwell",
       "link": "https://calendar.app.google/ZdMXTbXdimzvKWT66",
       "tiene_cita": true,
-      "fecha": "2026-12-17",
-      "hora": "1:00pm",
+      "fecha": "2026-12-16",
+      "hora": "12:00pm",
       "zona_horaria": "(GMT-05:00) Eastern Time - New York",
       "motivo": "Primera hora confirmada"
     },
     {
       "nombre": "John Burgon",
       "link": "https://calendar.app.google/gTurUDniTKwaxvEr9",
-      "tiene_cita": true,
-      "fecha": "2026-12-16",
-      "hora": "1:45pm",
+      "tiene_cita": false,
+      "fecha": null,
+      "hora": null,
       "zona_horaria": "(GMT-05:00) Eastern Time - New York",
-      "motivo": "Primera hora confirmada"
+      "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "Ezra Bloomfield",
@@ -1409,11 +1409,11 @@
     {
       "nombre": "Anne Marie Coleman",
       "link": "https://calendar.app.google/ebCz8881VqGQi5Ty8",
-      "tiene_cita": false,
-      "fecha": null,
-      "hora": null,
+      "tiene_cita": true,
+      "fecha": "2026-12-20",
+      "hora": "10:30am",
       "zona_horaria": "(GMT-05:00) Eastern Time - New York",
-      "motivo": "No se encontraron horarios en los próximos meses revisados"
+      "motivo": "Primera hora confirmada"
     },
     {
       "nombre": "Matthew Olsen",
@@ -1698,8 +1698,8 @@
       "nombre": "Ashlyn Western",
       "link": "https://calendar.app.google/YG3qmLBe2ZwDWBvb8",
       "tiene_cita": true,
-      "fecha": "2026-12-15",
-      "hora": "3:00pm",
+      "fecha": "2026-12-16",
+      "hora": "12:30pm",
       "zona_horaria": "(GMT-05:00) Eastern Time - New York",
       "motivo": "Primera hora confirmada"
     },
@@ -1816,7 +1816,7 @@
       "link": "https://calendar.app.google/kHFaBcsvrbbJSzhs9",
       "tiene_cita": true,
       "fecha": "2026-12-15",
-      "hora": "12:00pm",
+      "hora": "12:30pm",
       "zona_horaria": "(GMT-05:00) Eastern Time - New York",
       "motivo": "Primera hora confirmada"
     },
@@ -1978,7 +1978,7 @@
       "link": "https://calendar.app.google/fxDEXHAneuw8HYg86",
       "tiene_cita": true,
       "fecha": "2026-12-19",
-      "hora": "12:00pm",
+      "hora": "1:33pm",
       "zona_horaria": "(GMT-05:00) Eastern Time - New York",
       "motivo": "Primera hora confirmada"
     },
@@ -2059,7 +2059,7 @@
       "link": "https://calendar.app.google/w2dpBL5ZbsmJSjPj7",
       "tiene_cita": true,
       "fecha": "2026-12-19",
-      "hora": "12:30pm",
+      "hora": "1:00pm",
       "zona_horaria": "(GMT-05:00) Eastern Time - New York",
       "motivo": "Primera hora confirmada"
     },
@@ -2140,7 +2140,7 @@
       "link": "https://calendar.app.google/gLE3maqTmjmfXNUAA",
       "tiene_cita": true,
       "fecha": "2026-12-16",
-      "hora": "1:00pm",
+      "hora": "2:00pm",
       "zona_horaria": "(GMT-05:00) Eastern Time - New York",
       "motivo": "Primera hora confirmada"
     },
@@ -2219,11 +2219,11 @@
     {
       "nombre": "Kate Brown",
       "link": "https://calendar.app.google/KYdaq1zggRdfyrBx8",
-      "tiene_cita": true,
-      "fecha": "2026-12-15",
-      "hora": "2:30pm",
+      "tiene_cita": false,
+      "fecha": null,
+      "hora": null,
       "zona_horaria": "(GMT-05:00) Eastern Time - New York",
-      "motivo": "Primera hora confirmada"
+      "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "Elder Brigham Bailey",
@@ -2311,7 +2311,7 @@
       "link": "https://calendar.app.google/mxdLDJqRknttRUkJ8",
       "tiene_cita": true,
       "fecha": "2026-12-17",
-      "hora": "9:00am",
+      "hora": "9:30am",
       "zona_horaria": "(GMT-05:00) Eastern Time - New York",
       "motivo": "Primera hora confirmada"
     },
@@ -2325,5 +2325,5 @@
       "motivo": "Primera hora confirmada"
     }
   ],
-  "actualizado": "2026-12-12T18:07:16.960Z"
+  "actualizado": "2026-12-13T07:38:35.641Z"
 }
