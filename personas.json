@@ -1,50 +1,190 @@
 {
   "personas": [
     {
+      "nombre": "Jonah Settle",
+      "link": "https://calendar.app.google/sFpA6XVj8tZhpt7o7",
+      "fecha": "2026-12-18",
+      "hora": "8:00am",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago"
+    },
+    {
+      "nombre": "Aryah Sutton",
+      "link": "https://calendar.app.google/dNrS3XFPfAr5T3Cu8",
+      "fecha": "2026-12-23",
+      "hora": "1:00pm",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago"
+    },
+    {
+      "nombre": "Sandra Hancock",
+      "link": "https://calendar.app.google/8fCPKPkTcWjuUJEw7",
+      "fecha": "2026-12-23",
+      "hora": "1:00pm",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago"
+    },
+    {
+      "nombre": "Elder Mckeon",
+      "link": "https://calendar.app.google/FJV1FPretpkqwQT87",
+      "fecha": "2026-12-23",
+      "hora": "1:30pm",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago"
+    },
+    {
+      "nombre": "Marlea Haberkamp",
+      "link": "https://calendar.app.google/ZbAyk2RT174PrYqS8",
+      "fecha": "2026-12-23",
+      "hora": "10:00am",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago"
+    },
+    {
+      "nombre": "Sister Whitney Morgan",
+      "link": "https://calendar.app.google/eLbaHvQS9DoMcUCXA",
+      "fecha": "2026-12-23",
+      "hora": "10:00am",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago"
+    },
+    {
+      "nombre": "Aaron Hill",
+      "link": "https://calendar.app.google/vcpjUTPyaiMb8Bhf8",
+      "fecha": "2026-12-23",
+      "hora": "10:30am",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago"
+    },
+    {
+      "nombre": "James Jensen",
+      "link": "https://calendar.app.google/Uu4PHFn7urgSwH767",
+      "fecha": "2026-12-23",
+      "hora": "10:30am",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago"
+    },
+    {
+      "nombre": "Sister Clark",
+      "link": "https://calendar.app.google/4so8BR62KznpWNN97",
+      "fecha": "2026-12-23",
+      "hora": "10:30am",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago"
+    },
+    {
+      "nombre": "Ashlyn Western",
+      "link": "https://calendar.app.google/YG3qmLBe2ZwDWBvb8",
+      "fecha": "2026-12-23",
+      "hora": "11:00am",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago"
+    },
+    {
+      "nombre": "Sister McDowell",
+      "link": "https://calendar.app.google/mtb96c5HkKwKVVrUA",
+      "fecha": "2026-12-23",
+      "hora": "11:00am",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago"
+    },
+    {
+      "nombre": "Brent Baugh",
+      "link": "https://calendar.app.google/XYVBUdw3YLYBhNuV6",
+      "fecha": "2026-12-23",
+      "hora": "11:30am",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago"
+    },
+    {
+      "nombre": "Barbara Martin",
+      "link": "https://calendar.app.google/gLE3maqTmjmfXNUAA",
+      "fecha": "2026-12-23",
+      "hora": "12:00pm",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago"
+    },
+    {
+      "nombre": "Leslie Thomas",
+      "link": "https://calendar.app.google/MDyu8RSTrG9Vtg4w6",
+      "fecha": "2026-12-23",
+      "hora": "12:00pm",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago"
+    },
+    {
+      "nombre": "Sister Raskey",
+      "link": "https://calendar.app.google/dSquAApaiQurGWTc8",
+      "fecha": "2026-12-23",
+      "hora": "2:00pm",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago"
+    },
+    {
+      "nombre": "Sister Wright",
+      "link": "https://calendar.app.google/qb7qGDVd39K6ptQe8",
+      "fecha": "2026-12-23",
+      "hora": "2:00pm",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago"
+    },
+    {
+      "nombre": "Amber Hunter",
+      "link": "https://calendar.app.google/pkHNEViKbjPU6Et97",
+      "fecha": "2026-12-23",
+      "hora": "3:30pm",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago"
+    },
+    {
+      "nombre": "Elder Sungalu",
+      "link": "https://calendar.app.google/RFCXvjNaT11udhfKA",
+      "fecha": "2026-12-23",
+      "hora": "8:30am",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago"
+    },
+    {
+      "nombre": "Elder Levi",
+      "link": "https://calendar.app.google/aUnL3rjQRCumnQuP7",
+      "fecha": "2026-12-23",
+      "hora": "9:00am",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago"
+    },
+    {
+      "nombre": "Elder Doherty",
+      "link": "https://calendar.app.google/B4KynNjE32XXVB5n8",
+      "fecha": "2026-12-23",
+      "hora": "9:30am",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago"
+    },
+    {
+      "nombre": "Erica Taney",
+      "link": "https://calendar.app.google/XwaZg3Z8KEPNVZye6",
+      "fecha": "2026-12-30",
+      "hora": "9:00am",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago"
+    },
+    {
       "nombre": "Lucas Kraude",
       "link": "https://calendar.app.google/dpDEPPrrRJUSju5c7",
       "fecha": "2027-01-06",
-      "hora": "4:35pm",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
+      "hora": "3:35pm",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago"
     },
     {
       "nombre": "Johnny Johnson",
       "link": "https://calendar.app.google/Wg6Svz6GibqFkqdk9",
       "fecha": "2027-01-11",
-      "hora": "7:00am",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
+      "hora": "6:00am",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago"
     },
     {
       "nombre": "Cheryl Rosenberg",
       "link": "https://calendar.app.google/ZeHP9Mz8zPsjTeVv7",
       "fecha": "2027-01-13",
-      "hora": "6:00pm",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
+      "hora": "5:00pm",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago"
     },
     {
       "nombre": "Ashley Haslam",
       "link": "https://calendar.app.google/M2GpVZsLPp1ZuMRJ7",
       "fecha": "2027-01-20",
-      "hora": "12:00pm",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
-    },
-    {
-      "nombre": "Maria Kommers",
-      "link": "https://calendar.app.google/X7uy51QRjHRUWD4w6",
-      "fecha": "2027-02-01",
-      "hora": "10:30am",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
+      "hora": "11:00am",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago"
     },
     {
       "nombre": "MJ Jouttenus",
       "link": "https://calendar.app.google/xeJEbTe5JSjJkxCG7",
       "fecha": "2027-02-05",
-      "hora": "11:00am",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
+      "hora": "10:00am",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago"
     }
   ],
-  "revisados": 194,
-  "total_disponibles": 6,
+  "revisados": 193,
+  "total_disponibles": 26,
   "detalle": [
     {
       "nombre": "Emma Peterson",
@@ -52,7 +192,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -61,7 +201,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -70,7 +210,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -79,7 +219,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -88,7 +228,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -97,7 +237,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -106,7 +246,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -124,7 +264,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -133,7 +273,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -142,7 +282,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -151,7 +291,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -160,7 +300,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -169,7 +309,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -178,7 +318,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -187,7 +327,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -196,7 +336,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -223,17 +363,17 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "Elder Doherty",
       "link": "https://calendar.app.google/B4KynNjE32XXVB5n8",
-      "tiene_cita": false,
-      "fecha": null,
-      "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
-      "motivo": "No se encontraron horarios en los próximos meses revisados"
+      "tiene_cita": true,
+      "fecha": "2026-12-23",
+      "hora": "9:30am",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
+      "motivo": "Primera hora confirmada"
     },
     {
       "nombre": "Rebecca Stone",
@@ -241,7 +381,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -250,7 +390,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -259,7 +399,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -274,11 +414,11 @@
     {
       "nombre": "Sister Wright",
       "link": "https://calendar.app.google/qb7qGDVd39K6ptQe8",
-      "tiene_cita": false,
-      "fecha": null,
-      "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
-      "motivo": "No se encontraron horarios en los próximos meses revisados"
+      "tiene_cita": true,
+      "fecha": "2026-12-23",
+      "hora": "2:00pm",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
+      "motivo": "Primera hora confirmada"
     },
     {
       "nombre": "Nicole Remund",
@@ -286,7 +426,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -304,7 +444,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -313,7 +453,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -322,7 +462,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -331,7 +471,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -367,7 +507,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -385,7 +525,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -394,7 +534,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -403,17 +543,17 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "Sister Whitney Morgan",
       "link": "https://calendar.app.google/eLbaHvQS9DoMcUCXA",
-      "tiene_cita": false,
-      "fecha": null,
-      "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
-      "motivo": "No se encontraron horarios en los próximos meses revisados"
+      "tiene_cita": true,
+      "fecha": "2026-12-23",
+      "hora": "10:00am",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
+      "motivo": "Primera hora confirmada"
     },
     {
       "nombre": "Elder Calvin Smith",
@@ -421,7 +561,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -430,7 +570,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -439,7 +579,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -448,7 +588,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -457,7 +597,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -466,17 +606,17 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "Sister Raskey",
       "link": "https://calendar.app.google/dSquAApaiQurGWTc8",
-      "tiene_cita": false,
-      "fecha": null,
-      "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
-      "motivo": "No se encontraron horarios en los próximos meses revisados"
+      "tiene_cita": true,
+      "fecha": "2026-12-23",
+      "hora": "2:00pm",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
+      "motivo": "Primera hora confirmada"
     },
     {
       "nombre": "Bonnie Forrest",
@@ -484,7 +624,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -493,7 +633,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -502,7 +642,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -511,7 +651,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -520,7 +660,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -528,18 +668,18 @@
       "link": "https://calendar.app.google/xeJEbTe5JSjJkxCG7",
       "tiene_cita": true,
       "fecha": "2027-02-05",
-      "hora": "11:00am",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "hora": "10:00am",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "Primera hora confirmada"
     },
     {
       "nombre": "Brent Baugh",
       "link": "https://calendar.app.google/XYVBUdw3YLYBhNuV6",
-      "tiene_cita": false,
-      "fecha": null,
-      "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
-      "motivo": "No se encontraron horarios en los próximos meses revisados"
+      "tiene_cita": true,
+      "fecha": "2026-12-23",
+      "hora": "11:30am",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
+      "motivo": "Primera hora confirmada"
     },
     {
       "nombre": "Alexa Webb",
@@ -547,7 +687,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -556,7 +696,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -565,7 +705,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -574,7 +714,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -583,7 +723,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -592,7 +732,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -601,7 +741,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -610,7 +750,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -619,7 +759,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -628,7 +768,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -637,7 +777,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -646,7 +786,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -655,7 +795,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -673,7 +813,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -682,7 +822,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -691,7 +831,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -700,7 +840,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -718,7 +858,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -727,7 +867,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -736,17 +876,8 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
-    },
-    {
-      "nombre": "Maria Kommers",
-      "link": "https://calendar.app.google/X7uy51QRjHRUWD4w6",
-      "tiene_cita": true,
-      "fecha": "2027-02-01",
-      "hora": "10:30am",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
-      "motivo": "Primera hora confirmada"
     },
     {
       "nombre": "Amy Chappell",
@@ -754,7 +885,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -763,7 +894,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -772,7 +903,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -781,17 +912,17 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "James Jensen",
       "link": "https://calendar.app.google/Uu4PHFn7urgSwH767",
-      "tiene_cita": false,
-      "fecha": null,
-      "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
-      "motivo": "No se encontraron horarios en los próximos meses revisados"
+      "tiene_cita": true,
+      "fecha": "2026-12-23",
+      "hora": "10:30am",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
+      "motivo": "Primera hora confirmada"
     },
     {
       "nombre": "Jonas Hagman",
@@ -808,17 +939,17 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "Sandra Hancock",
       "link": "https://calendar.app.google/8fCPKPkTcWjuUJEw7",
-      "tiene_cita": false,
-      "fecha": null,
-      "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
-      "motivo": "No se encontraron horarios en los próximos meses revisados"
+      "tiene_cita": true,
+      "fecha": "2026-12-23",
+      "hora": "1:00pm",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
+      "motivo": "Primera hora confirmada"
     },
     {
       "nombre": "Jason Christensen",
@@ -826,7 +957,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -835,7 +966,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -844,7 +975,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -853,7 +984,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -862,7 +993,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -871,7 +1002,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -880,7 +1011,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -898,7 +1029,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -907,7 +1038,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -916,7 +1047,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -925,7 +1056,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -934,7 +1065,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -943,7 +1074,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -952,26 +1083,26 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "Elder Sungalu",
       "link": "https://calendar.app.google/RFCXvjNaT11udhfKA",
-      "tiene_cita": false,
-      "fecha": null,
-      "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
-      "motivo": "No se encontraron horarios en los próximos meses revisados"
+      "tiene_cita": true,
+      "fecha": "2026-12-23",
+      "hora": "8:30am",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
+      "motivo": "Primera hora confirmada"
     },
     {
       "nombre": "Leslie Thomas",
       "link": "https://calendar.app.google/MDyu8RSTrG9Vtg4w6",
-      "tiene_cita": false,
-      "fecha": null,
-      "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
-      "motivo": "No se encontraron horarios en los próximos meses revisados"
+      "tiene_cita": true,
+      "fecha": "2026-12-23",
+      "hora": "12:00pm",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
+      "motivo": "Primera hora confirmada"
     },
     {
       "nombre": "Max Wilson",
@@ -985,11 +1116,11 @@
     {
       "nombre": "Elder Levi",
       "link": "https://calendar.app.google/aUnL3rjQRCumnQuP7",
-      "tiene_cita": false,
-      "fecha": null,
-      "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
-      "motivo": "No se encontraron horarios en los próximos meses revisados"
+      "tiene_cita": true,
+      "fecha": "2026-12-23",
+      "hora": "9:00am",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
+      "motivo": "Primera hora confirmada"
     },
     {
       "nombre": "Ezra Bloomfield",
@@ -1006,7 +1137,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1015,7 +1146,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1024,7 +1155,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1033,7 +1164,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1042,17 +1173,17 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "Jonah Settle",
       "link": "https://calendar.app.google/sFpA6XVj8tZhpt7o7",
-      "tiene_cita": false,
-      "fecha": null,
-      "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
-      "motivo": "No se encontraron horarios en los próximos meses revisados"
+      "tiene_cita": true,
+      "fecha": "2026-12-18",
+      "hora": "8:00am",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
+      "motivo": "Primera hora confirmada"
     },
     {
       "nombre": "Ethan Altamirano",
@@ -1068,8 +1199,8 @@
       "link": "https://calendar.app.google/dpDEPPrrRJUSju5c7",
       "tiene_cita": true,
       "fecha": "2027-01-06",
-      "hora": "4:35pm",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "hora": "3:35pm",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "Primera hora confirmada"
     },
     {
@@ -1078,7 +1209,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1093,11 +1224,11 @@
     {
       "nombre": "Aaron Hill",
       "link": "https://calendar.app.google/vcpjUTPyaiMb8Bhf8",
-      "tiene_cita": false,
-      "fecha": null,
-      "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
-      "motivo": "No se encontraron horarios en los próximos meses revisados"
+      "tiene_cita": true,
+      "fecha": "2026-12-23",
+      "hora": "10:30am",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
+      "motivo": "Primera hora confirmada"
     },
     {
       "nombre": "Allison Fullmer",
@@ -1105,7 +1236,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1114,7 +1245,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1123,7 +1254,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1132,7 +1263,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1141,7 +1272,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1150,7 +1281,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1159,17 +1290,17 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "Ashlyn Western",
       "link": "https://calendar.app.google/YG3qmLBe2ZwDWBvb8",
-      "tiene_cita": false,
-      "fecha": null,
-      "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
-      "motivo": "No se encontraron horarios en los próximos meses revisados"
+      "tiene_cita": true,
+      "fecha": "2026-12-23",
+      "hora": "11:00am",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
+      "motivo": "Primera hora confirmada"
     },
     {
       "nombre": "Jeanne Newby",
@@ -1177,7 +1308,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1186,17 +1317,17 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "Aryah Sutton",
       "link": "https://calendar.app.google/dNrS3XFPfAr5T3Cu8",
-      "tiene_cita": false,
-      "fecha": null,
-      "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
-      "motivo": "No se encontraron horarios en los próximos meses revisados"
+      "tiene_cita": true,
+      "fecha": "2026-12-23",
+      "hora": "1:00pm",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
+      "motivo": "Primera hora confirmada"
     },
     {
       "nombre": "Livia Harbach",
@@ -1204,7 +1335,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1213,7 +1344,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1222,7 +1353,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1231,7 +1362,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1240,7 +1371,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1249,25 +1380,25 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "Sister McDowell",
       "link": "https://calendar.app.google/mtb96c5HkKwKVVrUA",
-      "tiene_cita": false,
-      "fecha": null,
-      "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
-      "motivo": "No se encontraron horarios en los próximos meses revisados"
+      "tiene_cita": true,
+      "fecha": "2026-12-23",
+      "hora": "11:00am",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
+      "motivo": "Primera hora confirmada"
     },
     {
       "nombre": "Cheryl Rosenberg",
       "link": "https://calendar.app.google/ZeHP9Mz8zPsjTeVv7",
       "tiene_cita": true,
       "fecha": "2027-01-13",
-      "hora": "6:00pm",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "hora": "5:00pm",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "Primera hora confirmada"
     },
     {
@@ -1276,7 +1407,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1285,7 +1416,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1294,7 +1425,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1303,26 +1434,26 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "Amber Hunter",
       "link": "https://calendar.app.google/pkHNEViKbjPU6Et97",
-      "tiene_cita": false,
-      "fecha": null,
-      "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
-      "motivo": "No se encontraron horarios en los próximos meses revisados"
+      "tiene_cita": true,
+      "fecha": "2026-12-23",
+      "hora": "3:30pm",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
+      "motivo": "Primera hora confirmada"
     },
     {
       "nombre": "Sister Clark",
       "link": "https://calendar.app.google/4so8BR62KznpWNN97",
-      "tiene_cita": false,
-      "fecha": null,
-      "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
-      "motivo": "No se encontraron horarios en los próximos meses revisados"
+      "tiene_cita": true,
+      "fecha": "2026-12-23",
+      "hora": "10:30am",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
+      "motivo": "Primera hora confirmada"
     },
     {
       "nombre": "Ashlyn Whitlock",
@@ -1330,7 +1461,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1339,7 +1470,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1348,7 +1479,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1357,7 +1488,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1366,7 +1497,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1375,7 +1506,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1384,7 +1515,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1392,8 +1523,8 @@
       "link": "https://calendar.app.google/Wg6Svz6GibqFkqdk9",
       "tiene_cita": true,
       "fecha": "2027-01-11",
-      "hora": "7:00am",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "hora": "6:00am",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "Primera hora confirmada"
     },
     {
@@ -1411,7 +1542,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1420,7 +1551,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1429,7 +1560,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1438,7 +1569,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1447,7 +1578,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1455,8 +1586,8 @@
       "link": "https://calendar.app.google/M2GpVZsLPp1ZuMRJ7",
       "tiene_cita": true,
       "fecha": "2027-01-20",
-      "hora": "12:00pm",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "hora": "11:00am",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "Primera hora confirmada"
     },
     {
@@ -1483,7 +1614,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1492,7 +1623,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1501,7 +1632,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1510,7 +1641,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1528,7 +1659,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1537,7 +1668,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1546,17 +1677,17 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "Elder Mckeon",
       "link": "https://calendar.app.google/FJV1FPretpkqwQT87",
-      "tiene_cita": false,
-      "fecha": null,
-      "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
-      "motivo": "No se encontraron horarios en los próximos meses revisados"
+      "tiene_cita": true,
+      "fecha": "2026-12-23",
+      "hora": "1:30pm",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
+      "motivo": "Primera hora confirmada"
     },
     {
       "nombre": "Ralph C Lewis",
@@ -1564,7 +1695,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1573,17 +1704,17 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "Marlea Haberkamp",
       "link": "https://calendar.app.google/ZbAyk2RT174PrYqS8",
-      "tiene_cita": false,
-      "fecha": null,
-      "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
-      "motivo": "No se encontraron horarios en los próximos meses revisados"
+      "tiene_cita": true,
+      "fecha": "2026-12-23",
+      "hora": "10:00am",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
+      "motivo": "Primera hora confirmada"
     },
     {
       "nombre": "Tamara Foote",
@@ -1591,7 +1722,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1600,26 +1731,26 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "Barbara Martin",
       "link": "https://calendar.app.google/gLE3maqTmjmfXNUAA",
-      "tiene_cita": false,
-      "fecha": null,
-      "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
-      "motivo": "No se encontraron horarios en los próximos meses revisados"
+      "tiene_cita": true,
+      "fecha": "2026-12-23",
+      "hora": "12:00pm",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
+      "motivo": "Primera hora confirmada"
     },
     {
       "nombre": "Erica Taney",
       "link": "https://calendar.app.google/XwaZg3Z8KEPNVZye6",
-      "tiene_cita": false,
-      "fecha": null,
-      "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
-      "motivo": "No se encontraron horarios en los próximos meses revisados"
+      "tiene_cita": true,
+      "fecha": "2026-12-30",
+      "hora": "9:00am",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
+      "motivo": "Primera hora confirmada"
     },
     {
       "nombre": "Jacobie Hoopes",
@@ -1627,7 +1758,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1636,7 +1767,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1654,7 +1785,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1663,7 +1794,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1672,7 +1803,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1681,7 +1812,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1690,7 +1821,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1708,7 +1839,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1717,7 +1848,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1726,7 +1857,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1735,7 +1866,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1744,7 +1875,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1753,7 +1884,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1762,7 +1893,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1771,7 +1902,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1780,7 +1911,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1789,9 +1920,9 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-06:00) Central Time - Chicago",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     }
   ],
-  "actualizado": "2026-12-16T04:05:59.111Z"
+  "actualizado": "2026-12-16T15:26:50.018Z"
 }
