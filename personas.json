@@ -1,6 +1,13 @@
 {
   "personas": [
     {
+      "nombre": "Johnny Johnson",
+      "link": "https://calendar.app.google/Wg6Svz6GibqFkqdk9",
+      "fecha": "2026-12-21",
+      "hora": "7:00am",
+      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
+    },
+    {
       "nombre": "Kate Brown",
       "link": "https://calendar.app.google/KYdaq1zggRdfyrBx8",
       "fecha": "2026-12-22",
@@ -110,13 +117,6 @@
       "link": "https://calendar.app.google/UiaEXbaLuF5j6mwX7",
       "fecha": "2026-12-26",
       "hora": "9:00am",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
-    },
-    {
-      "nombre": "Johnny Johnson",
-      "link": "https://calendar.app.google/Wg6Svz6GibqFkqdk9",
-      "fecha": "2027-01-11",
-      "hora": "7:00am",
       "zona_horaria": "(GMT-05:00) Eastern Time - New York"
     },
     {
@@ -1487,7 +1487,7 @@
       "nombre": "Johnny Johnson",
       "link": "https://calendar.app.google/Wg6Svz6GibqFkqdk9",
       "tiene_cita": true,
-      "fecha": "2027-01-11",
+      "fecha": "2026-12-21",
       "hora": "7:00am",
       "zona_horaria": "(GMT-05:00) Eastern Time - New York",
       "motivo": "Primera hora confirmada"
@@ -1889,5 +1889,5 @@
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     }
   ],
-  "actualizado": "2026-12-19T16:00:07.445Z"
+  "actualizado": "2026-12-19T19:54:55.789Z"
 }
