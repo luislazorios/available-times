@@ -81,7 +81,7 @@
       "nombre": "Sister Olson",
       "link": "https://calendar.app.google/fxDEXHAneuw8HYg86",
       "fecha": "2026-12-31",
-      "hora": "12:00pm",
+      "hora": "12:31pm",
       "zona_horaria": "(GMT-05:00) Eastern Time - New York"
     },
     {
@@ -1556,7 +1556,7 @@
       "link": "https://calendar.app.google/fxDEXHAneuw8HYg86",
       "tiene_cita": true,
       "fecha": "2026-12-31",
-      "hora": "12:00pm",
+      "hora": "12:31pm",
       "zona_horaria": "(GMT-05:00) Eastern Time - New York",
       "motivo": "Primera hora confirmada"
     },
@@ -1903,5 +1903,5 @@
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     }
   ],
-  "actualizado": "2026-12-24T17:48:59.040Z"
+  "actualizado": "2026-12-24T22:21:23.041Z"
 }
