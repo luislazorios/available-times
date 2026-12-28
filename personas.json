@@ -1,414 +1,162 @@
 {
   "personas": [
     {
-      "nombre": "Henry Wheeler",
-      "link": "https://calendar.app.google/CaKvTXKDfmkW2WcJ7",
-      "fecha": "2026-12-31",
-      "hora": "1:00pm",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles"
-    },
-    {
-      "nombre": "Amy Chappell",
-      "link": "https://calendar.app.google/AaGcALZuoVsUJFNFA",
-      "fecha": "2026-12-31",
-      "hora": "11:00am",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles"
-    },
-    {
-      "nombre": "Lucas Kraude",
-      "link": "https://calendar.app.google/dpDEPPrrRJUSju5c7",
-      "fecha": "2027-01-01",
-      "hora": "11:10am",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles"
-    },
-    {
-      "nombre": "Ashlyn Whitlock",
-      "link": "https://calendar.app.google/HzU5VM5gV8ZwQJQe7",
-      "fecha": "2027-01-01",
-      "hora": "2:00pm",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles"
-    },
-    {
-      "nombre": "Jacob Nelson",
-      "link": "https://calendar.app.google/TKaTenAceJ2prd596",
-      "fecha": "2027-01-01",
-      "hora": "3:30pm",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles"
-    },
-    {
-      "nombre": "Elder Sungalu",
-      "link": "https://calendar.app.google/RFCXvjNaT11udhfKA",
-      "fecha": "2027-01-01",
-      "hora": "6:00am",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles"
-    },
-    {
-      "nombre": "James McPhie",
-      "link": "https://calendar.app.google/hDPcpFSdsNQCtTU4A",
-      "fecha": "2027-01-01",
-      "hora": "9:00am",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles"
-    },
-    {
-      "nombre": "Sister  Adams",
-      "link": "https://calendar.app.google/NEiv7Dt13qjKCSEz7",
-      "fecha": "2027-01-01",
-      "hora": "9:30am",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles"
-    },
-    {
-      "nombre": "Lucy Todd",
-      "link": "https://calendar.app.google/w2dpBL5ZbsmJSjPj7",
-      "fecha": "2027-01-02",
-      "hora": "10:00am",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles"
-    },
-    {
-      "nombre": "Sister McDowell",
-      "link": "https://calendar.app.google/mtb96c5HkKwKVVrUA",
-      "fecha": "2027-01-02",
-      "hora": "10:00am",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles"
-    },
-    {
-      "nombre": "Brennan Burnett",
-      "link": "https://calendar.app.google/XTfaBphLHmmNmhd19",
-      "fecha": "2027-01-02",
-      "hora": "7:30am",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles"
-    },
-    {
-      "nombre": "Luke Arnott",
-      "link": "https://calendar.app.google/xs7f7HA9azzcTv2VA",
-      "fecha": "2027-01-02",
-      "hora": "8:00am",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles"
-    },
-    {
-      "nombre": "Sister Olson",
-      "link": "https://calendar.app.google/fxDEXHAneuw8HYg86",
-      "fecha": "2027-01-02",
-      "hora": "9:31am",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles"
-    },
-    {
-      "nombre": "Eric Conover",
-      "link": "https://calendar.app.google/9kHjar6JL5HYyATm8",
-      "fecha": "2027-01-03",
-      "hora": "12:00pm",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles"
-    },
-    {
-      "nombre": "Dane Struve",
-      "link": "https://calendar.app.google/4m33cMynev2zQ8Dg9",
-      "fecha": "2027-01-03",
-      "hora": "2:00pm",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles"
-    },
-    {
-      "nombre": "Randy Crisler",
-      "link": "https://calendar.app.google/j3cgYjBUpBZNaeYPA",
-      "fecha": "2027-01-03",
-      "hora": "6:00am",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles"
-    },
-    {
-      "nombre": "Anne Marie Coleman",
-      "link": "https://calendar.app.google/ebCz8881VqGQi5Ty8",
-      "fecha": "2027-01-03",
-      "hora": "7:30am",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles"
-    },
-    {
-      "nombre": "Donna Cardon",
-      "link": "https://calendar.app.google/WRG1ttLLu3KxjSVg9",
-      "fecha": "2027-01-04",
-      "hora": "1:00pm",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles"
-    },
-    {
-      "nombre": "Barbara Martin",
-      "link": "https://calendar.app.google/gLE3maqTmjmfXNUAA",
-      "fecha": "2027-01-04",
-      "hora": "10:00am",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles"
-    },
-    {
-      "nombre": "Selena Miskin",
-      "link": "https://calendar.app.google/PXbadSF8sWg5d4jr9",
-      "fecha": "2027-01-04",
-      "hora": "10:00am",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles"
-    },
-    {
-      "nombre": "John Whiting",
-      "link": "https://calendar.app.google/KvSvKwPA3LotdHno9",
-      "fecha": "2027-01-04",
-      "hora": "10:30am",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles"
-    },
-    {
-      "nombre": "Elder Mckeon",
-      "link": "https://calendar.app.google/FJV1FPretpkqwQT87",
-      "fecha": "2027-01-04",
-      "hora": "11:00am",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles"
-    },
-    {
-      "nombre": "Sterling Ingram",
-      "link": "https://calendar.app.google/mh5deXgNnrJkwyDz9",
-      "fecha": "2027-01-04",
-      "hora": "11:00am",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles"
-    },
-    {
-      "nombre": "Curtis Bateman",
-      "link": "https://calendar.app.google/arRmm5ez5bLNAAnY8",
-      "fecha": "2027-01-04",
-      "hora": "12:00pm",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles"
-    },
-    {
-      "nombre": "Diane Pence",
-      "link": "https://calendar.app.google/6ziw1bqz85nJWnR28",
-      "fecha": "2027-01-04",
-      "hora": "12:00pm",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles"
-    },
-    {
       "nombre": "Tamara Foote",
       "link": "https://calendar.app.google/SCpzSKK7GTnE1W9J8",
       "fecha": "2027-01-04",
-      "hora": "12:00pm",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles"
-    },
-    {
-      "nombre": "Alyse Collins",
-      "link": "https://calendar.app.google/oDT1xUvxXpCzefTEA",
-      "fecha": "2027-01-04",
-      "hora": "2:30pm",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles"
-    },
-    {
-      "nombre": "Jacobie Hoopes",
-      "link": "https://calendar.app.google/fwQZgcHRku3mqMVJA",
-      "fecha": "2027-01-04",
-      "hora": "5:00am",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles"
-    },
-    {
-      "nombre": "Caroline Williams",
-      "link": "https://calendar.app.google/TCiDiMBBP43wKLGa6",
-      "fecha": "2027-01-04",
-      "hora": "5:00pm",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles"
-    },
-    {
-      "nombre": "Nicholas Budd",
-      "link": "https://calendar.app.google/5LyLNo5vudFoaA1Y8",
-      "fecha": "2027-01-04",
-      "hora": "5:00pm",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles"
-    },
-    {
-      "nombre": "Garth Knudson",
-      "link": "https://calendar.app.google/9PL4txgnYGSUTxmq5",
-      "fecha": "2027-01-04",
-      "hora": "5:30am",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles"
-    },
-    {
-      "nombre": "Reed Blau",
-      "link": "https://calendar.app.google/tzLWUQirmcsvt7d67",
-      "fecha": "2027-01-04",
-      "hora": "5:30am",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles"
-    },
-    {
-      "nombre": "Aryah Sutton",
-      "link": "https://calendar.app.google/dNrS3XFPfAr5T3Cu8",
-      "fecha": "2027-01-04",
-      "hora": "6:00am",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles"
-    },
-    {
-      "nombre": "Sister Worthington",
-      "link": "https://calendar.app.google/b2kbmBXjXN4sMwYMA",
-      "fecha": "2027-01-04",
-      "hora": "6:00am",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles"
-    },
-    {
-      "nombre": "Helen Williamson",
-      "link": "https://calendar.app.google/kpBiYUqc6JVcbozu8",
-      "fecha": "2027-01-04",
-      "hora": "6:30am",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles"
-    },
-    {
-      "nombre": "Jonah Settle",
-      "link": "https://calendar.app.google/sFpA6XVj8tZhpt7o7",
-      "fecha": "2027-01-04",
-      "hora": "6:30am",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles"
-    },
-    {
-      "nombre": "Elder Doherty",
-      "link": "https://calendar.app.google/B4KynNjE32XXVB5n8",
-      "fecha": "2027-01-04",
-      "hora": "7:00am",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles"
-    },
-    {
-      "nombre": "Jason Christensen",
-      "link": "https://calendar.app.google/xeKWBqgr44j53NJWA",
-      "fecha": "2027-01-04",
-      "hora": "7:00pm",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles"
-    },
-    {
-      "nombre": "Teresa Walker",
-      "link": "https://calendar.app.google/io4LT8fvcCdeu3Lc7",
-      "fecha": "2027-01-04",
-      "hora": "7:15am",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles"
-    },
-    {
-      "nombre": "Barbara Baugh",
-      "link": "https://calendar.app.google/KDw5BHCT92ipibXBA",
-      "fecha": "2027-01-04",
-      "hora": "7:30am",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles"
-    },
-    {
-      "nombre": "Aaron Hill",
-      "link": "https://calendar.app.google/vcpjUTPyaiMb8Bhf8",
-      "fecha": "2027-01-04",
-      "hora": "8:00am",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles"
-    },
-    {
-      "nombre": "Allison Fullmer",
-      "link": "https://calendar.app.google/N5T7vrhMYoiyKLsH7",
-      "fecha": "2027-01-04",
-      "hora": "8:00am",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles"
-    },
-    {
-      "nombre": "Connor Foutz",
-      "link": "https://calendar.app.google/J9Akwhv2QgJDuFzs5",
-      "fecha": "2027-01-04",
-      "hora": "8:00am",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles"
-    },
-    {
-      "nombre": "Elder Sherwood",
-      "link": "https://calendar.app.google/zsMkGYRezChnpncc8",
-      "fecha": "2027-01-04",
-      "hora": "8:00am",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles"
+      "hora": "1:00pm",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver"
     },
     {
       "nombre": "Marlea Haberkamp",
       "link": "https://calendar.app.google/ZbAyk2RT174PrYqS8",
       "fecha": "2027-01-04",
-      "hora": "8:00am",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles"
+      "hora": "10:00am",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver"
     },
     {
-      "nombre": "Ralph C Lewis",
-      "link": "https://calendar.app.google/sqWCwDL5AZtX6mf36",
+      "nombre": "Elizabeth Astle",
+      "link": "https://calendar.app.google/PtBTAFwdZVxXzwuP6",
       "fecha": "2027-01-04",
-      "hora": "8:00am",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles"
+      "hora": "11:30am",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver"
     },
     {
-      "nombre": "Sarah Idiart",
-      "link": "https://calendar.app.google/5W1XWBaA9C7p9aQ1A",
+      "nombre": "John Whiting",
+      "link": "https://calendar.app.google/KvSvKwPA3LotdHno9",
       "fecha": "2027-01-04",
-      "hora": "8:00am",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles"
+      "hora": "11:30am",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver"
     },
     {
-      "nombre": "James Jensen",
-      "link": "https://calendar.app.google/Uu4PHFn7urgSwH767",
+      "nombre": "Elder Mckeon",
+      "link": "https://calendar.app.google/FJV1FPretpkqwQT87",
       "fecha": "2027-01-04",
-      "hora": "8:30am",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles"
-    },
-    {
-      "nombre": "Jeff Smith",
-      "link": "https://calendar.app.google/ZhwskFEZHHXoeNV27",
-      "fecha": "2027-01-04",
-      "hora": "8:30am",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles"
-    },
-    {
-      "nombre": "Brent Baugh",
-      "link": "https://calendar.app.google/XYVBUdw3YLYBhNuV6",
-      "fecha": "2027-01-04",
-      "hora": "9:30am",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles"
-    },
-    {
-      "nombre": "Shelly Felt",
-      "link": "https://calendar.app.google/2ueBHtHrPu34Gvyq9",
-      "fecha": "2027-01-04",
-      "hora": "9:30am",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles"
-    },
-    {
-      "nombre": "Richard Young",
-      "link": "https://calendar.app.google/FYpw1eBANsM8Xi7UA",
-      "fecha": "2027-01-11",
       "hora": "12:00pm",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles"
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver"
+    },
+    {
+      "nombre": "Aaron Hill",
+      "link": "https://calendar.app.google/vcpjUTPyaiMb8Bhf8",
+      "fecha": "2027-01-04",
+      "hora": "12:30pm",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver"
+    },
+    {
+      "nombre": "Sterling Ingram",
+      "link": "https://calendar.app.google/mh5deXgNnrJkwyDz9",
+      "fecha": "2027-01-04",
+      "hora": "12:45pm",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver"
+    },
+    {
+      "nombre": "Diane Pence",
+      "link": "https://calendar.app.google/6ziw1bqz85nJWnR28",
+      "fecha": "2027-01-04",
+      "hora": "2:00pm",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver"
+    },
+    {
+      "nombre": "Alyse Collins",
+      "link": "https://calendar.app.google/oDT1xUvxXpCzefTEA",
+      "fecha": "2027-01-04",
+      "hora": "3:30pm",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver"
+    },
+    {
+      "nombre": "Frances Carlson",
+      "link": "https://calendar.app.google/FAUwoe7iQgKDs3Wh6",
+      "fecha": "2027-01-04",
+      "hora": "5:00pm",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver"
+    },
+    {
+      "nombre": "Caroline Williams",
+      "link": "https://calendar.app.google/TCiDiMBBP43wKLGa6",
+      "fecha": "2027-01-04",
+      "hora": "6:00pm",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver"
+    },
+    {
+      "nombre": "Nicholas Budd",
+      "link": "https://calendar.app.google/5LyLNo5vudFoaA1Y8",
+      "fecha": "2027-01-04",
+      "hora": "6:00pm",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver"
+    },
+    {
+      "nombre": "Aryah Sutton",
+      "link": "https://calendar.app.google/dNrS3XFPfAr5T3Cu8",
+      "fecha": "2027-01-04",
+      "hora": "7:30am",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver"
+    },
+    {
+      "nombre": "Jonah Settle",
+      "link": "https://calendar.app.google/sFpA6XVj8tZhpt7o7",
+      "fecha": "2027-01-04",
+      "hora": "7:30am",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver"
+    },
+    {
+      "nombre": "Elder Doherty",
+      "link": "https://calendar.app.google/B4KynNjE32XXVB5n8",
+      "fecha": "2027-01-04",
+      "hora": "8:30am",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver"
+    },
+    {
+      "nombre": "Jason Christensen",
+      "link": "https://calendar.app.google/xeKWBqgr44j53NJWA",
+      "fecha": "2027-01-04",
+      "hora": "8:30pm",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver"
     },
     {
       "nombre": "Erica Taney",
       "link": "https://calendar.app.google/XwaZg3Z8KEPNVZye6",
-      "fecha": "2027-01-11",
-      "hora": "7:00am",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles"
-    },
-    {
-      "nombre": "Raegan Monson",
-      "link": "https://calendar.app.google/nzYcDnt7TtuzjUqi6",
-      "fecha": "2027-01-11",
-      "hora": "7:45am",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles"
+      "fecha": "2027-01-06",
+      "hora": "8:00am",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver"
     },
     {
       "nombre": "Johnny Johnson",
       "link": "https://calendar.app.google/Wg6Svz6GibqFkqdk9",
-      "fecha": "2027-01-18",
-      "hora": "4:00am",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles"
+      "fecha": "2027-01-25",
+      "hora": "5:00am",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver"
     },
     {
-      "nombre": "Ashley Haslam",
-      "link": "https://calendar.app.google/M2GpVZsLPp1ZuMRJ7",
+      "nombre": "Lucas Kraude",
+      "link": "https://calendar.app.google/dpDEPPrrRJUSju5c7",
       "fecha": "2027-01-27",
-      "hora": "9:30am",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles"
+      "hora": "3:10pm",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver"
     },
     {
       "nombre": "Cheryl Rosenberg",
       "link": "https://calendar.app.google/ZeHP9Mz8zPsjTeVv7",
       "fecha": "2027-02-03",
-      "hora": "2:30pm",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles"
+      "hora": "4:00pm",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver"
+    },
+    {
+      "nombre": "Ashley Haslam",
+      "link": "https://calendar.app.google/M2GpVZsLPp1ZuMRJ7",
+      "fecha": "2027-02-08",
+      "hora": "4:00pm",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver"
     },
     {
       "nombre": "MJ Jouttenus",
       "link": "https://calendar.app.google/xeJEbTe5JSjJkxCG7",
-      "fecha": "2027-02-19",
-      "hora": "8:30am",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles"
+      "fecha": "2027-02-26",
+      "hora": "9:30am",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver"
     }
   ],
   "revisados": 193,
-  "total_disponibles": 58,
+  "total_disponibles": 22,
   "detalle": [
     {
       "nombre": "Emma Peterson",
@@ -416,7 +164,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -425,7 +173,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -434,7 +182,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -443,7 +191,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -452,7 +200,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -461,7 +209,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -469,8 +217,8 @@
       "link": "https://calendar.app.google/5LyLNo5vudFoaA1Y8",
       "tiene_cita": true,
       "fecha": "2027-01-04",
-      "hora": "5:00pm",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "hora": "6:00pm",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "Primera hora confirmada"
     },
     {
@@ -488,17 +236,17 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "Jacob Nelson",
       "link": "https://calendar.app.google/TKaTenAceJ2prd596",
-      "tiene_cita": true,
-      "fecha": "2027-01-01",
-      "hora": "3:30pm",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
-      "motivo": "Primera hora confirmada"
+      "tiene_cita": false,
+      "fecha": null,
+      "hora": null,
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
+      "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "Brent Hansen",
@@ -506,7 +254,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -515,7 +263,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -524,7 +272,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -532,18 +280,18 @@
       "link": "https://calendar.app.google/6ziw1bqz85nJWnR28",
       "tiene_cita": true,
       "fecha": "2027-01-04",
-      "hora": "12:00pm",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "hora": "2:00pm",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "Primera hora confirmada"
     },
     {
       "nombre": "Frances Carlson",
       "link": "https://calendar.app.google/FAUwoe7iQgKDs3Wh6",
-      "tiene_cita": false,
-      "fecha": null,
-      "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
-      "motivo": "No se encontraron horarios en los próximos meses revisados"
+      "tiene_cita": true,
+      "fecha": "2027-01-04",
+      "hora": "5:00pm",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
+      "motivo": "Primera hora confirmada"
     },
     {
       "nombre": "Stacy Woods",
@@ -551,7 +299,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -560,7 +308,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -587,7 +335,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -595,8 +343,8 @@
       "link": "https://calendar.app.google/B4KynNjE32XXVB5n8",
       "tiene_cita": true,
       "fecha": "2027-01-04",
-      "hora": "7:00am",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "hora": "8:30am",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "Primera hora confirmada"
     },
     {
@@ -605,7 +353,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -614,7 +362,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -623,7 +371,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -641,7 +389,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -650,7 +398,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -668,7 +416,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -677,17 +425,17 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "Eric Conover",
       "link": "https://calendar.app.google/9kHjar6JL5HYyATm8",
-      "tiene_cita": true,
-      "fecha": "2027-01-03",
-      "hora": "12:00pm",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
-      "motivo": "Primera hora confirmada"
+      "tiene_cita": false,
+      "fecha": null,
+      "hora": null,
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
+      "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "Tana Grames",
@@ -695,7 +443,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -731,7 +479,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -746,11 +494,11 @@
     {
       "nombre": "James McPhie",
       "link": "https://calendar.app.google/hDPcpFSdsNQCtTU4A",
-      "tiene_cita": true,
-      "fecha": "2027-01-01",
-      "hora": "9:00am",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
-      "motivo": "Primera hora confirmada"
+      "tiene_cita": false,
+      "fecha": null,
+      "hora": null,
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
+      "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "Sister Plummer",
@@ -758,17 +506,17 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "Dane Struve",
       "link": "https://calendar.app.google/4m33cMynev2zQ8Dg9",
-      "tiene_cita": true,
-      "fecha": "2027-01-03",
-      "hora": "2:00pm",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
-      "motivo": "Primera hora confirmada"
+      "tiene_cita": false,
+      "fecha": null,
+      "hora": null,
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
+      "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "Sister Whitney Morgan",
@@ -776,7 +524,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -785,7 +533,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -794,7 +542,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -803,17 +551,17 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "Raegan Monson",
       "link": "https://calendar.app.google/nzYcDnt7TtuzjUqi6",
-      "tiene_cita": true,
-      "fecha": "2027-01-11",
-      "hora": "7:45am",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
-      "motivo": "Primera hora confirmada"
+      "tiene_cita": false,
+      "fecha": null,
+      "hora": null,
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
+      "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "Aaron Ludwig",
@@ -821,17 +569,17 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "Sister  Adams",
       "link": "https://calendar.app.google/NEiv7Dt13qjKCSEz7",
-      "tiene_cita": true,
-      "fecha": "2027-01-01",
-      "hora": "9:30am",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
-      "motivo": "Primera hora confirmada"
+      "tiene_cita": false,
+      "fecha": null,
+      "hora": null,
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
+      "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "Sister Raskey",
@@ -839,7 +587,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -848,7 +596,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -857,7 +605,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -866,7 +614,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -875,7 +623,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -884,26 +632,26 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "MJ Jouttenus",
       "link": "https://calendar.app.google/xeJEbTe5JSjJkxCG7",
       "tiene_cita": true,
-      "fecha": "2027-02-19",
-      "hora": "8:30am",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "fecha": "2027-02-26",
+      "hora": "9:30am",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "Primera hora confirmada"
     },
     {
       "nombre": "Brent Baugh",
       "link": "https://calendar.app.google/XYVBUdw3YLYBhNuV6",
-      "tiene_cita": true,
-      "fecha": "2027-01-04",
-      "hora": "9:30am",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
-      "motivo": "Primera hora confirmada"
+      "tiene_cita": false,
+      "fecha": null,
+      "hora": null,
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
+      "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "Alexa Webb",
@@ -911,7 +659,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -920,7 +668,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -929,7 +677,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -938,7 +686,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -947,7 +695,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -956,7 +704,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -964,8 +712,8 @@
       "link": "https://calendar.app.google/TCiDiMBBP43wKLGa6",
       "tiene_cita": true,
       "fecha": "2027-01-04",
-      "hora": "5:00pm",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "hora": "6:00pm",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "Primera hora confirmada"
     },
     {
@@ -974,7 +722,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -983,17 +731,17 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "Randy Crisler",
       "link": "https://calendar.app.google/j3cgYjBUpBZNaeYPA",
-      "tiene_cita": true,
-      "fecha": "2027-01-03",
-      "hora": "6:00am",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
-      "motivo": "Primera hora confirmada"
+      "tiene_cita": false,
+      "fecha": null,
+      "hora": null,
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
+      "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "Allie Starr",
@@ -1001,7 +749,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1010,7 +758,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1019,7 +767,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1037,7 +785,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1046,7 +794,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1055,7 +803,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1064,7 +812,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1082,17 +830,17 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "Donna Cardon",
       "link": "https://calendar.app.google/WRG1ttLLu3KxjSVg9",
-      "tiene_cita": true,
-      "fecha": "2027-01-04",
-      "hora": "1:00pm",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
-      "motivo": "Primera hora confirmada"
+      "tiene_cita": false,
+      "fecha": null,
+      "hora": null,
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
+      "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "Amelia Dahle",
@@ -1100,26 +848,26 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "Amy Chappell",
       "link": "https://calendar.app.google/AaGcALZuoVsUJFNFA",
-      "tiene_cita": true,
-      "fecha": "2026-12-31",
-      "hora": "11:00am",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
-      "motivo": "Primera hora confirmada"
+      "tiene_cita": false,
+      "fecha": null,
+      "hora": null,
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
+      "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "Selena Miskin",
       "link": "https://calendar.app.google/PXbadSF8sWg5d4jr9",
-      "tiene_cita": true,
-      "fecha": "2027-01-04",
-      "hora": "10:00am",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
-      "motivo": "Primera hora confirmada"
+      "tiene_cita": false,
+      "fecha": null,
+      "hora": null,
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
+      "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "Jason Nielson",
@@ -1127,7 +875,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1136,17 +884,17 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "James Jensen",
       "link": "https://calendar.app.google/Uu4PHFn7urgSwH767",
-      "tiene_cita": true,
-      "fecha": "2027-01-04",
-      "hora": "8:30am",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
-      "motivo": "Primera hora confirmada"
+      "tiene_cita": false,
+      "fecha": null,
+      "hora": null,
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
+      "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "Jonas Hagman",
@@ -1163,7 +911,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1172,7 +920,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1180,8 +928,8 @@
       "link": "https://calendar.app.google/xeKWBqgr44j53NJWA",
       "tiene_cita": true,
       "fecha": "2027-01-04",
-      "hora": "7:00pm",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "hora": "8:30pm",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "Primera hora confirmada"
     },
     {
@@ -1190,17 +938,17 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "Helen Williamson",
       "link": "https://calendar.app.google/kpBiYUqc6JVcbozu8",
-      "tiene_cita": true,
-      "fecha": "2027-01-04",
-      "hora": "6:30am",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
-      "motivo": "Primera hora confirmada"
+      "tiene_cita": false,
+      "fecha": null,
+      "hora": null,
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
+      "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "Sister Hunter",
@@ -1208,7 +956,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1217,26 +965,26 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "Henry Wheeler",
       "link": "https://calendar.app.google/CaKvTXKDfmkW2WcJ7",
-      "tiene_cita": true,
-      "fecha": "2026-12-31",
-      "hora": "1:00pm",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
-      "motivo": "Primera hora confirmada"
+      "tiene_cita": false,
+      "fecha": null,
+      "hora": null,
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
+      "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "Anne Marie Coleman",
       "link": "https://calendar.app.google/ebCz8881VqGQi5Ty8",
-      "tiene_cita": true,
-      "fecha": "2027-01-03",
-      "hora": "7:30am",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
-      "motivo": "Primera hora confirmada"
+      "tiene_cita": false,
+      "fecha": null,
+      "hora": null,
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
+      "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "Matthew Olsen",
@@ -1253,17 +1001,17 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "Garth Knudson",
       "link": "https://calendar.app.google/9PL4txgnYGSUTxmq5",
-      "tiene_cita": true,
-      "fecha": "2027-01-04",
-      "hora": "5:30am",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
-      "motivo": "Primera hora confirmada"
+      "tiene_cita": false,
+      "fecha": null,
+      "hora": null,
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
+      "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "David Wise",
@@ -1271,7 +1019,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1280,7 +1028,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1289,7 +1037,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1298,26 +1046,26 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "Brennan Burnett",
       "link": "https://calendar.app.google/XTfaBphLHmmNmhd19",
-      "tiene_cita": true,
-      "fecha": "2027-01-02",
-      "hora": "7:30am",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
-      "motivo": "Primera hora confirmada"
+      "tiene_cita": false,
+      "fecha": null,
+      "hora": null,
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
+      "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "Elder Sungalu",
       "link": "https://calendar.app.google/RFCXvjNaT11udhfKA",
-      "tiene_cita": true,
-      "fecha": "2027-01-01",
-      "hora": "6:00am",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
-      "motivo": "Primera hora confirmada"
+      "tiene_cita": false,
+      "fecha": null,
+      "hora": null,
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
+      "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "Leslie Thomas",
@@ -1325,7 +1073,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1361,7 +1109,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1370,7 +1118,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1379,17 +1127,17 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "Elizabeth Astle",
       "link": "https://calendar.app.google/PtBTAFwdZVxXzwuP6",
-      "tiene_cita": false,
-      "fecha": null,
-      "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
-      "motivo": "No se encontraron horarios en los próximos meses revisados"
+      "tiene_cita": true,
+      "fecha": "2027-01-04",
+      "hora": "11:30am",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
+      "motivo": "Primera hora confirmada"
     },
     {
       "nombre": "Elder Hyrum Scott",
@@ -1397,7 +1145,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1405,8 +1153,8 @@
       "link": "https://calendar.app.google/sFpA6XVj8tZhpt7o7",
       "tiene_cita": true,
       "fecha": "2027-01-04",
-      "hora": "6:30am",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "hora": "7:30am",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "Primera hora confirmada"
     },
     {
@@ -1422,9 +1170,9 @@
       "nombre": "Lucas Kraude",
       "link": "https://calendar.app.google/dpDEPPrrRJUSju5c7",
       "tiene_cita": true,
-      "fecha": "2027-01-01",
-      "hora": "11:10am",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "fecha": "2027-01-27",
+      "hora": "3:10pm",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "Primera hora confirmada"
     },
     {
@@ -1433,7 +1181,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1450,36 +1198,36 @@
       "link": "https://calendar.app.google/vcpjUTPyaiMb8Bhf8",
       "tiene_cita": true,
       "fecha": "2027-01-04",
-      "hora": "8:00am",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "hora": "12:30pm",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "Primera hora confirmada"
     },
     {
       "nombre": "Allison Fullmer",
       "link": "https://calendar.app.google/N5T7vrhMYoiyKLsH7",
-      "tiene_cita": true,
-      "fecha": "2027-01-04",
-      "hora": "8:00am",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
-      "motivo": "Primera hora confirmada"
+      "tiene_cita": false,
+      "fecha": null,
+      "hora": null,
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
+      "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "Sister Worthington",
       "link": "https://calendar.app.google/b2kbmBXjXN4sMwYMA",
-      "tiene_cita": true,
-      "fecha": "2027-01-04",
-      "hora": "6:00am",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
-      "motivo": "Primera hora confirmada"
+      "tiene_cita": false,
+      "fecha": null,
+      "hora": null,
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
+      "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "Elder Sherwood",
       "link": "https://calendar.app.google/zsMkGYRezChnpncc8",
-      "tiene_cita": true,
-      "fecha": "2027-01-04",
-      "hora": "8:00am",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
-      "motivo": "Primera hora confirmada"
+      "tiene_cita": false,
+      "fecha": null,
+      "hora": null,
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
+      "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "Eileen Squires",
@@ -1487,7 +1235,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1496,25 +1244,25 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "Connor Foutz",
       "link": "https://calendar.app.google/J9Akwhv2QgJDuFzs5",
-      "tiene_cita": true,
-      "fecha": "2027-01-04",
-      "hora": "8:00am",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
-      "motivo": "Primera hora confirmada"
+      "tiene_cita": false,
+      "fecha": null,
+      "hora": null,
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
+      "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "John Whiting",
       "link": "https://calendar.app.google/KvSvKwPA3LotdHno9",
       "tiene_cita": true,
       "fecha": "2027-01-04",
-      "hora": "10:30am",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "hora": "11:30am",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "Primera hora confirmada"
     },
     {
@@ -1532,7 +1280,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1541,7 +1289,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1549,8 +1297,8 @@
       "link": "https://calendar.app.google/dNrS3XFPfAr5T3Cu8",
       "tiene_cita": true,
       "fecha": "2027-01-04",
-      "hora": "6:00am",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "hora": "7:30am",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "Primera hora confirmada"
     },
     {
@@ -1559,7 +1307,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1568,7 +1316,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1577,7 +1325,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1586,7 +1334,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1595,7 +1343,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1604,25 +1352,25 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "Sister McDowell",
       "link": "https://calendar.app.google/mtb96c5HkKwKVVrUA",
-      "tiene_cita": true,
-      "fecha": "2027-01-02",
-      "hora": "10:00am",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
-      "motivo": "Primera hora confirmada"
+      "tiene_cita": false,
+      "fecha": null,
+      "hora": null,
+      "zona_horaria": "Zona horaria no indicada",
+      "motivo": "No se pudo leer el mes del calendario"
     },
     {
       "nombre": "Cheryl Rosenberg",
       "link": "https://calendar.app.google/ZeHP9Mz8zPsjTeVv7",
       "tiene_cita": true,
       "fecha": "2027-02-03",
-      "hora": "2:30pm",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "hora": "4:00pm",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "Primera hora confirmada"
     },
     {
@@ -1630,8 +1378,8 @@
       "link": "https://calendar.app.google/oDT1xUvxXpCzefTEA",
       "tiene_cita": true,
       "fecha": "2027-01-04",
-      "hora": "2:30pm",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "hora": "3:30pm",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "Primera hora confirmada"
     },
     {
@@ -1640,17 +1388,17 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "Richard Young",
       "link": "https://calendar.app.google/FYpw1eBANsM8Xi7UA",
-      "tiene_cita": true,
-      "fecha": "2027-01-11",
-      "hora": "12:00pm",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
-      "motivo": "Primera hora confirmada"
+      "tiene_cita": false,
+      "fecha": null,
+      "hora": null,
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
+      "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "Sister Williamson",
@@ -1658,7 +1406,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1667,7 +1415,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1676,17 +1424,17 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "Ashlyn Whitlock",
       "link": "https://calendar.app.google/HzU5VM5gV8ZwQJQe7",
-      "tiene_cita": true,
-      "fecha": "2027-01-01",
-      "hora": "2:00pm",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
-      "motivo": "Primera hora confirmada"
+      "tiene_cita": false,
+      "fecha": null,
+      "hora": null,
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
+      "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "Rebecca Boren",
@@ -1694,7 +1442,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1703,7 +1451,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1712,7 +1460,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1721,7 +1469,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1730,25 +1478,25 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "Teresa Walker",
       "link": "https://calendar.app.google/io4LT8fvcCdeu3Lc7",
-      "tiene_cita": true,
-      "fecha": "2027-01-04",
-      "hora": "7:15am",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
-      "motivo": "Primera hora confirmada"
+      "tiene_cita": false,
+      "fecha": null,
+      "hora": null,
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
+      "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "Johnny Johnson",
       "link": "https://calendar.app.google/Wg6Svz6GibqFkqdk9",
       "tiene_cita": true,
-      "fecha": "2027-01-18",
-      "hora": "4:00am",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "fecha": "2027-01-25",
+      "hora": "5:00am",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "Primera hora confirmada"
     },
     {
@@ -1763,11 +1511,11 @@
     {
       "nombre": "Shelly Felt",
       "link": "https://calendar.app.google/2ueBHtHrPu34Gvyq9",
-      "tiene_cita": true,
-      "fecha": "2027-01-04",
-      "hora": "9:30am",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
-      "motivo": "Primera hora confirmada"
+      "tiene_cita": false,
+      "fecha": null,
+      "hora": null,
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
+      "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "Mark Warner",
@@ -1775,7 +1523,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1784,7 +1532,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1793,25 +1541,25 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "Sister Olson",
       "link": "https://calendar.app.google/fxDEXHAneuw8HYg86",
-      "tiene_cita": true,
-      "fecha": "2027-01-02",
-      "hora": "9:31am",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
-      "motivo": "Primera hora confirmada"
+      "tiene_cita": false,
+      "fecha": null,
+      "hora": null,
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
+      "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "Ashley Haslam",
       "link": "https://calendar.app.google/M2GpVZsLPp1ZuMRJ7",
       "tiene_cita": true,
-      "fecha": "2027-01-27",
-      "hora": "9:30am",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "fecha": "2027-02-08",
+      "hora": "4:00pm",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "Primera hora confirmada"
     },
     {
@@ -1835,11 +1583,11 @@
     {
       "nombre": "Reed Blau",
       "link": "https://calendar.app.google/tzLWUQirmcsvt7d67",
-      "tiene_cita": true,
-      "fecha": "2027-01-04",
-      "hora": "5:30am",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
-      "motivo": "Primera hora confirmada"
+      "tiene_cita": false,
+      "fecha": null,
+      "hora": null,
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
+      "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "Rebecca Holmstrom",
@@ -1847,17 +1595,17 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "Sarah Idiart",
       "link": "https://calendar.app.google/5W1XWBaA9C7p9aQ1A",
-      "tiene_cita": true,
-      "fecha": "2027-01-04",
-      "hora": "8:00am",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
-      "motivo": "Primera hora confirmada"
+      "tiene_cita": false,
+      "fecha": null,
+      "hora": null,
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
+      "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "Ann Fenton",
@@ -1865,7 +1613,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1880,11 +1628,11 @@
     {
       "nombre": "Lucy Todd",
       "link": "https://calendar.app.google/w2dpBL5ZbsmJSjPj7",
-      "tiene_cita": true,
-      "fecha": "2027-01-02",
-      "hora": "10:00am",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
-      "motivo": "Primera hora confirmada"
+      "tiene_cita": false,
+      "fecha": null,
+      "hora": null,
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
+      "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "Kim Wheeler",
@@ -1892,7 +1640,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1901,7 +1649,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1909,18 +1657,18 @@
       "link": "https://calendar.app.google/FJV1FPretpkqwQT87",
       "tiene_cita": true,
       "fecha": "2027-01-04",
-      "hora": "11:00am",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "hora": "12:00pm",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "Primera hora confirmada"
     },
     {
       "nombre": "Ralph C Lewis",
       "link": "https://calendar.app.google/sqWCwDL5AZtX6mf36",
-      "tiene_cita": true,
-      "fecha": "2027-01-04",
-      "hora": "8:00am",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
-      "motivo": "Primera hora confirmada"
+      "tiene_cita": false,
+      "fecha": null,
+      "hora": null,
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
+      "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "katherine Baxter",
@@ -1928,7 +1676,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1936,8 +1684,8 @@
       "link": "https://calendar.app.google/ZbAyk2RT174PrYqS8",
       "tiene_cita": true,
       "fecha": "2027-01-04",
-      "hora": "8:00am",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "hora": "10:00am",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "Primera hora confirmada"
     },
     {
@@ -1945,8 +1693,8 @@
       "link": "https://calendar.app.google/SCpzSKK7GTnE1W9J8",
       "tiene_cita": true,
       "fecha": "2027-01-04",
-      "hora": "12:00pm",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "hora": "1:00pm",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "Primera hora confirmada"
     },
     {
@@ -1955,35 +1703,35 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "Barbara Martin",
       "link": "https://calendar.app.google/gLE3maqTmjmfXNUAA",
-      "tiene_cita": true,
-      "fecha": "2027-01-04",
-      "hora": "10:00am",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
-      "motivo": "Primera hora confirmada"
+      "tiene_cita": false,
+      "fecha": null,
+      "hora": null,
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
+      "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "Erica Taney",
       "link": "https://calendar.app.google/XwaZg3Z8KEPNVZye6",
       "tiene_cita": true,
-      "fecha": "2027-01-11",
-      "hora": "7:00am",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "fecha": "2027-01-06",
+      "hora": "8:00am",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "Primera hora confirmada"
     },
     {
       "nombre": "Jacobie Hoopes",
       "link": "https://calendar.app.google/fwQZgcHRku3mqMVJA",
-      "tiene_cita": true,
-      "fecha": "2027-01-04",
-      "hora": "5:00am",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
-      "motivo": "Primera hora confirmada"
+      "tiene_cita": false,
+      "fecha": null,
+      "hora": null,
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
+      "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "Sister Thompson",
@@ -1991,7 +1739,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -2006,20 +1754,20 @@
     {
       "nombre": "Curtis Bateman",
       "link": "https://calendar.app.google/arRmm5ez5bLNAAnY8",
-      "tiene_cita": true,
-      "fecha": "2027-01-04",
-      "hora": "12:00pm",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
-      "motivo": "Primera hora confirmada"
+      "tiene_cita": false,
+      "fecha": null,
+      "hora": null,
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
+      "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "Jeff Smith",
       "link": "https://calendar.app.google/ZhwskFEZHHXoeNV27",
-      "tiene_cita": true,
-      "fecha": "2027-01-04",
-      "hora": "8:30am",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
-      "motivo": "Primera hora confirmada"
+      "tiene_cita": false,
+      "fecha": null,
+      "hora": null,
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
+      "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "Elder Harris",
@@ -2027,7 +1775,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -2036,7 +1784,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -2045,7 +1793,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -2063,7 +1811,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -2072,17 +1820,17 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "Luke Arnott",
       "link": "https://calendar.app.google/xs7f7HA9azzcTv2VA",
-      "tiene_cita": true,
-      "fecha": "2027-01-02",
-      "hora": "8:00am",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
-      "motivo": "Primera hora confirmada"
+      "tiene_cita": false,
+      "fecha": null,
+      "hora": null,
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
+      "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "Jean Muir",
@@ -2090,17 +1838,17 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "Barbara Baugh",
       "link": "https://calendar.app.google/KDw5BHCT92ipibXBA",
-      "tiene_cita": true,
-      "fecha": "2027-01-04",
-      "hora": "7:30am",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
-      "motivo": "Primera hora confirmada"
+      "tiene_cita": false,
+      "fecha": null,
+      "hora": null,
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
+      "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "Ryan LeMasters",
@@ -2108,7 +1856,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -2117,7 +1865,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -2126,7 +1874,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -2135,7 +1883,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -2143,10 +1891,10 @@
       "link": "https://calendar.app.google/mh5deXgNnrJkwyDz9",
       "tiene_cita": true,
       "fecha": "2027-01-04",
-      "hora": "11:00am",
-      "zona_horaria": "(GMT-08:00) Pacific Time - Los Angeles",
+      "hora": "12:45pm",
+      "zona_horaria": "(GMT-07:00) Mountain Time - Denver",
       "motivo": "Primera hora confirmada"
     }
   ],
-  "actualizado": "2026-12-28T08:07:53.136Z"
+  "actualizado": "2026-12-28T19:03:43.044Z"
 }
