@@ -1,239 +1,421 @@
 {
   "personas": [
     {
-      "nombre": "Bonnie Webber",
-      "link": "https://calendar.app.google/mhTN11LcQqkXAbDr8",
+      "nombre": "Sister Alatini",
+      "link": "https://calendar.app.google/H2DJURrJx4Zr2w866",
+      "fecha": "2026-12-31",
+      "hora": "8:00am",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix"
+    },
+    {
+      "nombre": "Lisa Pace",
+      "link": "https://calendar.app.google/AVQMNwV3EjpdQqwf7",
+      "fecha": "2026-12-31",
+      "hora": "8:30am",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix"
+    },
+    {
+      "nombre": "Sister Hyre",
+      "link": "https://calendar.app.google/QHTcqSGbfooT7cg8A",
       "fecha": "2027-01-05",
-      "hora": "11:30am",
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto"
-    },
-    {
-      "nombre": "Barbara Martin",
-      "link": "https://calendar.app.google/gLE3maqTmjmfXNUAA",
-      "fecha": "2027-01-06",
-      "hora": "1:00pm",
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto"
-    },
-    {
-      "nombre": "Leslie Thomas",
-      "link": "https://calendar.app.google/MDyu8RSTrG9Vtg4w6",
-      "fecha": "2027-01-06",
-      "hora": "1:00pm",
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto"
-    },
-    {
-      "nombre": "Aryah Sutton",
-      "link": "https://calendar.app.google/dNrS3XFPfAr5T3Cu8",
-      "fecha": "2027-01-06",
-      "hora": "10:00am",
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto"
-    },
-    {
-      "nombre": "Teresa Walker",
-      "link": "https://calendar.app.google/io4LT8fvcCdeu3Lc7",
-      "fecha": "2027-01-06",
-      "hora": "10:15am",
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto"
-    },
-    {
-      "nombre": "Alyse Collins",
-      "link": "https://calendar.app.google/oDT1xUvxXpCzefTEA",
-      "fecha": "2027-01-06",
-      "hora": "10:30am",
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto"
-    },
-    {
-      "nombre": "Ann Fenton",
-      "link": "https://calendar.app.google/rePzcupnJmGbNoVFA",
-      "fecha": "2027-01-06",
-      "hora": "11:00am",
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto"
-    },
-    {
-      "nombre": "Ralph C Lewis",
-      "link": "https://calendar.app.google/sqWCwDL5AZtX6mf36",
-      "fecha": "2027-01-06",
-      "hora": "11:00am",
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto"
-    },
-    {
-      "nombre": "Aaron Hill",
-      "link": "https://calendar.app.google/vcpjUTPyaiMb8Bhf8",
-      "fecha": "2027-01-06",
-      "hora": "11:30am",
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto"
-    },
-    {
-      "nombre": "Elder Hyrum Scott",
-      "link": "https://calendar.app.google/KsVT2uLz1uZpsXXG6",
-      "fecha": "2027-01-06",
-      "hora": "11:30am",
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto"
-    },
-    {
-      "nombre": "Jenny Draper",
-      "link": "https://calendar.app.google/ThMYvw7yZJjsJdgGA",
-      "fecha": "2027-01-06",
-      "hora": "11:30am",
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto"
-    },
-    {
-      "nombre": "Sister Clark",
-      "link": "https://calendar.app.google/4so8BR62KznpWNN97",
-      "fecha": "2027-01-06",
-      "hora": "11:30am",
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto"
-    },
-    {
-      "nombre": "Sharon Elwell",
-      "link": "https://calendar.app.google/ZdMXTbXdimzvKWT66",
-      "fecha": "2027-01-06",
-      "hora": "12:00pm",
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto"
-    },
-    {
-      "nombre": "Brent Baugh",
-      "link": "https://calendar.app.google/XYVBUdw3YLYBhNuV6",
-      "fecha": "2027-01-06",
-      "hora": "12:30pm",
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto"
-    },
-    {
-      "nombre": "Kim Wheeler",
-      "link": "https://calendar.app.google/rQhQB55eavN2GasC7",
-      "fecha": "2027-01-06",
-      "hora": "2:30pm",
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto"
-    },
-    {
-      "nombre": "Kim Wheeler",
-      "link": "https://calendar.app.google/1xXaer7QGpHAeNZL6",
-      "fecha": "2027-01-06",
-      "hora": "2:30pm",
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto"
+      "hora": "8:00am",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix"
     },
     {
       "nombre": "Sister Raskey",
       "link": "https://calendar.app.google/dSquAApaiQurGWTc8",
       "fecha": "2027-01-06",
-      "hora": "3:00pm",
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto"
+      "hora": "1:00pm",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix"
     },
     {
-      "nombre": "Sister Wright",
-      "link": "https://calendar.app.google/qb7qGDVd39K6ptQe8",
+      "nombre": "Brent Baugh",
+      "link": "https://calendar.app.google/XYVBUdw3YLYBhNuV6",
       "fecha": "2027-01-06",
-      "hora": "4:00pm",
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto"
+      "hora": "10:30am",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix"
+    },
+    {
+      "nombre": "Barbara Martin",
+      "link": "https://calendar.app.google/gLE3maqTmjmfXNUAA",
+      "fecha": "2027-01-06",
+      "hora": "11:00am",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix"
+    },
+    {
+      "nombre": "Leslie Thomas",
+      "link": "https://calendar.app.google/MDyu8RSTrG9Vtg4w6",
+      "fecha": "2027-01-06",
+      "hora": "11:00am",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix"
+    },
+    {
+      "nombre": "Kim Wheeler",
+      "link": "https://calendar.app.google/rQhQB55eavN2GasC7",
+      "fecha": "2027-01-06",
+      "hora": "12:30pm",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix"
+    },
+    {
+      "nombre": "Kim Wheeler",
+      "link": "https://calendar.app.google/1xXaer7QGpHAeNZL6",
+      "fecha": "2027-01-06",
+      "hora": "12:30pm",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix"
     },
     {
       "nombre": "Amber Hunter",
       "link": "https://calendar.app.google/pkHNEViKbjPU6Et97",
       "fecha": "2027-01-06",
-      "hora": "4:30pm",
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto"
+      "hora": "3:00pm",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix"
     },
     {
       "nombre": "Emily Felix",
       "link": "https://calendar.app.google/hEfH7TJG7aJXDS5Z6",
       "fecha": "2027-01-06",
-      "hora": "6:00pm",
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto"
+      "hora": "4:00pm",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix"
     },
     {
       "nombre": "Margo Aston",
       "link": "https://calendar.app.google/Mx3SeWcJymewMXrg7",
       "fecha": "2027-01-06",
-      "hora": "8:00pm",
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto"
+      "hora": "6:00pm",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix"
     },
     {
       "nombre": "Reed Blau",
       "link": "https://calendar.app.google/tzLWUQirmcsvt7d67",
       "fecha": "2027-01-06",
-      "hora": "9:15am",
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto"
+      "hora": "7:15am",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix"
     },
     {
       "nombre": "Elder Sungalu",
       "link": "https://calendar.app.google/RFCXvjNaT11udhfKA",
       "fecha": "2027-01-06",
-      "hora": "9:30am",
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto"
+      "hora": "7:30am",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix"
     },
     {
       "nombre": "John Merrell",
       "link": "https://calendar.app.google/w5DmotEKmm1p78VE9",
       "fecha": "2027-01-06",
-      "hora": "9:30am",
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto"
+      "hora": "7:30am",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix"
     },
     {
       "nombre": "Kay Merrell",
       "link": "https://calendar.app.google/gpQ53R5bXqWjFhy4A",
       "fecha": "2027-01-06",
+      "hora": "7:30am",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix"
+    },
+    {
+      "nombre": "Aryah Sutton",
+      "link": "https://calendar.app.google/dNrS3XFPfAr5T3Cu8",
+      "fecha": "2027-01-06",
+      "hora": "8:00am",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix"
+    },
+    {
+      "nombre": "Teresa Walker",
+      "link": "https://calendar.app.google/io4LT8fvcCdeu3Lc7",
+      "fecha": "2027-01-06",
+      "hora": "8:15am",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix"
+    },
+    {
+      "nombre": "Alyse Collins",
+      "link": "https://calendar.app.google/oDT1xUvxXpCzefTEA",
+      "fecha": "2027-01-06",
+      "hora": "8:30am",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix"
+    },
+    {
+      "nombre": "Ann Fenton",
+      "link": "https://calendar.app.google/rePzcupnJmGbNoVFA",
+      "fecha": "2027-01-06",
+      "hora": "9:00am",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix"
+    },
+    {
+      "nombre": "Ralph C Lewis",
+      "link": "https://calendar.app.google/sqWCwDL5AZtX6mf36",
+      "fecha": "2027-01-06",
+      "hora": "9:00am",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix"
+    },
+    {
+      "nombre": "Aaron Hill",
+      "link": "https://calendar.app.google/vcpjUTPyaiMb8Bhf8",
+      "fecha": "2027-01-06",
       "hora": "9:30am",
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto"
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix"
     },
     {
-      "nombre": "Erica Taney",
-      "link": "https://calendar.app.google/XwaZg3Z8KEPNVZye6",
-      "fecha": "2027-01-13",
+      "nombre": "Elder Hyrum Scott",
+      "link": "https://calendar.app.google/KsVT2uLz1uZpsXXG6",
+      "fecha": "2027-01-06",
+      "hora": "9:30am",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix"
+    },
+    {
+      "nombre": "Jenny Draper",
+      "link": "https://calendar.app.google/ThMYvw7yZJjsJdgGA",
+      "fecha": "2027-01-06",
+      "hora": "9:30am",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix"
+    },
+    {
+      "nombre": "Sister Clark",
+      "link": "https://calendar.app.google/4so8BR62KznpWNN97",
+      "fecha": "2027-01-06",
+      "hora": "9:30am",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix"
+    },
+    {
+      "nombre": "Eileen Squires",
+      "link": "https://calendar.app.google/zUTP4F8azx8na1mz8",
+      "fecha": "2027-01-07",
       "hora": "10:00am",
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto"
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix"
     },
     {
-      "nombre": "Raegan Monson",
-      "link": "https://calendar.app.google/nzYcDnt7TtuzjUqi6",
-      "fecha": "2027-01-13",
-      "hora": "10:45am",
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto"
+      "nombre": "Jennalyn Stuart",
+      "link": "https://calendar.app.google/wjPLhptb4xWyGwMm9",
+      "fecha": "2027-01-07",
+      "hora": "10:00am",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix"
     },
     {
-      "nombre": "Laurie Atanasio",
-      "link": "https://calendar.app.google/N65bgafkQecdjuMN8",
-      "fecha": "2027-01-13",
+      "nombre": "Amy Chappell",
+      "link": "https://calendar.app.google/AaGcALZuoVsUJFNFA",
+      "fecha": "2027-01-07",
+      "hora": "11:00am",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix"
+    },
+    {
+      "nombre": "Annika Huff",
+      "link": "https://calendar.app.google/e8xdXqh7hf2UTykd7",
+      "fecha": "2027-01-07",
+      "hora": "11:00am",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix"
+    },
+    {
+      "nombre": "Sandra Hancock",
+      "link": "https://calendar.app.google/8fCPKPkTcWjuUJEw7",
+      "fecha": "2027-01-07",
+      "hora": "12:00pm",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix"
+    },
+    {
+      "nombre": "Sister Wright",
+      "link": "https://calendar.app.google/qb7qGDVd39K6ptQe8",
+      "fecha": "2027-01-07",
+      "hora": "12:00pm",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix"
+    },
+    {
+      "nombre": "Sterling Ingram",
+      "link": "https://calendar.app.google/mh5deXgNnrJkwyDz9",
+      "fecha": "2027-01-07",
+      "hora": "12:00pm",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix"
+    },
+    {
+      "nombre": "Aaron Ludwig",
+      "link": "https://calendar.app.google/3UzGwsY1EEDQaAeu5",
+      "fecha": "2027-01-07",
       "hora": "12:30pm",
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto"
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix"
+    },
+    {
+      "nombre": "Henry Wheeler",
+      "link": "https://calendar.app.google/CaKvTXKDfmkW2WcJ7",
+      "fecha": "2027-01-07",
+      "hora": "2:00pm",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix"
+    },
+    {
+      "nombre": "Jesse Sparks",
+      "link": "https://calendar.app.google/fLFYM2zcWSofQBW17",
+      "fecha": "2027-01-07",
+      "hora": "5:30pm",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix"
+    },
+    {
+      "nombre": "Rebecca Stone",
+      "link": "https://calendar.app.google/54waBn7tJd9BNdDaA",
+      "fecha": "2027-01-07",
+      "hora": "6:30am",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix"
+    },
+    {
+      "nombre": "Alexa Webb",
+      "link": "https://calendar.app.google/vspzeG2wRppzbyTv5",
+      "fecha": "2027-01-07",
+      "hora": "7:00am",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix"
+    },
+    {
+      "nombre": "Cindy Harrison",
+      "link": "https://calendar.app.google/57Se2EXwwXbRKdji7",
+      "fecha": "2027-01-07",
+      "hora": "7:00am",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix"
+    },
+    {
+      "nombre": "Sister Williamson",
+      "link": "https://calendar.app.google/pa7fJb3oMHZ6w2vZA",
+      "fecha": "2027-01-07",
+      "hora": "7:00am",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix"
+    },
+    {
+      "nombre": "Sister Worthington",
+      "link": "https://calendar.app.google/b2kbmBXjXN4sMwYMA",
+      "fecha": "2027-01-07",
+      "hora": "7:00am",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix"
+    },
+    {
+      "nombre": "Theresa Sexton",
+      "link": "https://calendar.app.google/1v4nBusWqi8xBiDTA",
+      "fecha": "2027-01-07",
+      "hora": "7:00am",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix"
+    },
+    {
+      "nombre": "Matt Richards",
+      "link": "https://calendar.app.google/yFdHnFNgajEpnNx87",
+      "fecha": "2027-01-07",
+      "hora": "7:30pm",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix"
+    },
+    {
+      "nombre": "Elise Hall",
+      "link": "https://calendar.app.google/GH9FgQEnUTtwunMu7",
+      "fecha": "2027-01-07",
+      "hora": "8:00am",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix"
+    },
+    {
+      "nombre": "Sister Thompson",
+      "link": "https://calendar.app.google/AFf3Deo8pu8rEZ1N6",
+      "fecha": "2027-01-07",
+      "hora": "8:00am",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix"
+    },
+    {
+      "nombre": "Chris Allen",
+      "link": "https://calendar.app.google/LHjUV45vwfp1p7nR6",
+      "fecha": "2027-01-07",
+      "hora": "9:00am",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix"
+    },
+    {
+      "nombre": "Nicole Remund",
+      "link": "https://calendar.app.google/CFuoMJt2rjBXqcheA",
+      "fecha": "2027-01-07",
+      "hora": "9:00am",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix"
+    },
+    {
+      "nombre": "Stanley Bingham",
+      "link": "https://calendar.app.google/RM3cfGc2X3b9726cA",
+      "fecha": "2027-01-07",
+      "hora": "9:00am",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix"
+    },
+    {
+      "nombre": "Stephanie Webber",
+      "link": "https://calendar.app.google/P4nTY8UFnj5JkQcc7",
+      "fecha": "2027-01-07",
+      "hora": "9:00am",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix"
+    },
+    {
+      "nombre": "Bonnie Webber",
+      "link": "https://calendar.app.google/mhTN11LcQqkXAbDr8",
+      "fecha": "2027-01-07",
+      "hora": "9:30am",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix"
+    },
+    {
+      "nombre": "Kristen Matley",
+      "link": "https://calendar.app.google/fWoBfwyx8XG2XCKe9",
+      "fecha": "2027-01-07",
+      "hora": "9:30am",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix"
     },
     {
       "nombre": "Richard Young",
       "link": "https://calendar.app.google/FYpw1eBANsM8Xi7UA",
       "fecha": "2027-01-13",
-      "hora": "3:00pm",
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto"
+      "hora": "1:00pm",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix"
+    },
+    {
+      "nombre": "Laurie Atanasio",
+      "link": "https://calendar.app.google/N65bgafkQecdjuMN8",
+      "fecha": "2027-01-13",
+      "hora": "10:30am",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix"
+    },
+    {
+      "nombre": "Erica Taney",
+      "link": "https://calendar.app.google/XwaZg3Z8KEPNVZye6",
+      "fecha": "2027-01-13",
+      "hora": "8:00am",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix"
+    },
+    {
+      "nombre": "Raegan Monson",
+      "link": "https://calendar.app.google/nzYcDnt7TtuzjUqi6",
+      "fecha": "2027-01-13",
+      "hora": "8:45am",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix"
+    },
+    {
+      "nombre": "Jonah Tietjen",
+      "link": "https://calendar.app.google/hJfSAdsqXrQHvnWj6",
+      "fecha": "2027-01-14",
+      "hora": "9:00pm",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix"
     },
     {
       "nombre": "Johnny Johnson",
       "link": "https://calendar.app.google/Wg6Svz6GibqFkqdk9",
       "fecha": "2027-01-25",
-      "hora": "7:00am",
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto"
+      "hora": "5:00am",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix"
     },
     {
       "nombre": "Lucas Kraude",
       "link": "https://calendar.app.google/dpDEPPrrRJUSju5c7",
       "fecha": "2027-01-27",
-      "hora": "5:10pm",
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto"
+      "hora": "3:10pm",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix"
     },
     {
       "nombre": "Ashley Haslam",
       "link": "https://calendar.app.google/M2GpVZsLPp1ZuMRJ7",
       "fecha": "2027-02-08",
-      "hora": "6:00pm",
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto"
+      "hora": "4:00pm",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix"
     },
     {
       "nombre": "Cheryl Rosenberg",
       "link": "https://calendar.app.google/ZeHP9Mz8zPsjTeVv7",
       "fecha": "2027-02-10",
-      "hora": "6:30pm",
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto"
+      "hora": "4:30pm",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix"
     }
   ],
   "revisados": 194,
-  "total_disponibles": 33,
+  "total_disponibles": 59,
   "detalle": [
     {
       "nombre": "Emma Peterson",
@@ -250,35 +432,35 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "Sister Hyre",
       "link": "https://calendar.app.google/QHTcqSGbfooT7cg8A",
-      "tiene_cita": false,
-      "fecha": null,
-      "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
-      "motivo": "No se encontraron horarios en los próximos meses revisados"
+      "tiene_cita": true,
+      "fecha": "2027-01-05",
+      "hora": "8:00am",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
+      "motivo": "Primera hora confirmada"
     },
     {
       "nombre": "Lisa Pace",
       "link": "https://calendar.app.google/AVQMNwV3EjpdQqwf7",
-      "tiene_cita": false,
-      "fecha": null,
-      "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
-      "motivo": "No se encontraron horarios en los próximos meses revisados"
+      "tiene_cita": true,
+      "fecha": "2026-12-31",
+      "hora": "8:30am",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
+      "motivo": "Primera hora confirmada"
     },
     {
       "nombre": "Theresa Sexton",
       "link": "https://calendar.app.google/1v4nBusWqi8xBiDTA",
-      "tiene_cita": false,
-      "fecha": null,
-      "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
-      "motivo": "No se encontraron horarios en los próximos meses revisados"
+      "tiene_cita": true,
+      "fecha": "2027-01-07",
+      "hora": "7:00am",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
+      "motivo": "Primera hora confirmada"
     },
     {
       "nombre": "Wendy Grainger",
@@ -286,7 +468,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -295,7 +477,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -313,7 +495,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -322,7 +504,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -331,17 +513,17 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "Chris Allen",
       "link": "https://calendar.app.google/LHjUV45vwfp1p7nR6",
-      "tiene_cita": false,
-      "fecha": null,
-      "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
-      "motivo": "No se encontraron horarios en los próximos meses revisados"
+      "tiene_cita": true,
+      "fecha": "2027-01-07",
+      "hora": "9:00am",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
+      "motivo": "Primera hora confirmada"
     },
     {
       "nombre": "Brenley Burton",
@@ -349,7 +531,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -358,7 +540,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -367,7 +549,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -376,7 +558,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -385,7 +567,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -412,7 +594,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -421,26 +603,26 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "Rebecca Stone",
       "link": "https://calendar.app.google/54waBn7tJd9BNdDaA",
-      "tiene_cita": false,
-      "fecha": null,
-      "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
-      "motivo": "No se encontraron horarios en los próximos meses revisados"
+      "tiene_cita": true,
+      "fecha": "2027-01-07",
+      "hora": "6:30am",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
+      "motivo": "Primera hora confirmada"
     },
     {
       "nombre": "Matt Richards",
       "link": "https://calendar.app.google/yFdHnFNgajEpnNx87",
-      "tiene_cita": false,
-      "fecha": null,
-      "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
-      "motivo": "No se encontraron horarios en los próximos meses revisados"
+      "tiene_cita": true,
+      "fecha": "2027-01-07",
+      "hora": "7:30pm",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
+      "motivo": "Primera hora confirmada"
     },
     {
       "nombre": "Elizabeth Martinez",
@@ -448,7 +630,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -464,19 +646,19 @@
       "nombre": "Sister Wright",
       "link": "https://calendar.app.google/qb7qGDVd39K6ptQe8",
       "tiene_cita": true,
-      "fecha": "2027-01-06",
-      "hora": "4:00pm",
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "fecha": "2027-01-07",
+      "hora": "12:00pm",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "Primera hora confirmada"
     },
     {
       "nombre": "Nicole Remund",
       "link": "https://calendar.app.google/CFuoMJt2rjBXqcheA",
-      "tiene_cita": false,
-      "fecha": null,
-      "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
-      "motivo": "No se encontraron horarios en los próximos meses revisados"
+      "tiene_cita": true,
+      "fecha": "2027-01-07",
+      "hora": "9:00am",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
+      "motivo": "Primera hora confirmada"
     },
     {
       "nombre": "Claire Long",
@@ -490,11 +672,11 @@
     {
       "nombre": "Jonah Tietjen",
       "link": "https://calendar.app.google/hJfSAdsqXrQHvnWj6",
-      "tiene_cita": false,
-      "fecha": null,
-      "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
-      "motivo": "No se encontraron horarios en los próximos meses revisados"
+      "tiene_cita": true,
+      "fecha": "2027-01-14",
+      "hora": "9:00pm",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
+      "motivo": "Primera hora confirmada"
     },
     {
       "nombre": "Jordan Haws",
@@ -502,7 +684,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -511,7 +693,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -520,7 +702,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -553,11 +735,11 @@
     {
       "nombre": "Stanley Bingham",
       "link": "https://calendar.app.google/RM3cfGc2X3b9726cA",
-      "tiene_cita": false,
-      "fecha": null,
-      "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
-      "motivo": "No se encontraron horarios en los próximos meses revisados"
+      "tiene_cita": true,
+      "fecha": "2027-01-07",
+      "hora": "9:00am",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
+      "motivo": "Primera hora confirmada"
     },
     {
       "nombre": "Elder Holladay",
@@ -574,7 +756,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -583,7 +765,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -592,7 +774,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -601,7 +783,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -610,7 +792,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -619,35 +801,35 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "Cindy Harrison",
       "link": "https://calendar.app.google/57Se2EXwwXbRKdji7",
-      "tiene_cita": false,
-      "fecha": null,
-      "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
-      "motivo": "No se encontraron horarios en los próximos meses revisados"
+      "tiene_cita": true,
+      "fecha": "2027-01-07",
+      "hora": "7:00am",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
+      "motivo": "Primera hora confirmada"
     },
     {
       "nombre": "Raegan Monson",
       "link": "https://calendar.app.google/nzYcDnt7TtuzjUqi6",
       "tiene_cita": true,
       "fecha": "2027-01-13",
-      "hora": "10:45am",
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "hora": "8:45am",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "Primera hora confirmada"
     },
     {
       "nombre": "Aaron Ludwig",
       "link": "https://calendar.app.google/3UzGwsY1EEDQaAeu5",
-      "tiene_cita": false,
-      "fecha": null,
-      "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
-      "motivo": "No se encontraron horarios en los próximos meses revisados"
+      "tiene_cita": true,
+      "fecha": "2027-01-07",
+      "hora": "12:30pm",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
+      "motivo": "Primera hora confirmada"
     },
     {
       "nombre": "Sister  Adams",
@@ -655,7 +837,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -663,8 +845,8 @@
       "link": "https://calendar.app.google/dSquAApaiQurGWTc8",
       "tiene_cita": true,
       "fecha": "2027-01-06",
-      "hora": "3:00pm",
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "hora": "1:00pm",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "Primera hora confirmada"
     },
     {
@@ -673,7 +855,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -682,17 +864,17 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "Jennalyn Stuart",
       "link": "https://calendar.app.google/wjPLhptb4xWyGwMm9",
-      "tiene_cita": false,
-      "fecha": null,
-      "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
-      "motivo": "No se encontraron horarios en los próximos meses revisados"
+      "tiene_cita": true,
+      "fecha": "2027-01-07",
+      "hora": "10:00am",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
+      "motivo": "Primera hora confirmada"
     },
     {
       "nombre": "Grace Olsen",
@@ -700,7 +882,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -709,7 +891,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -718,7 +900,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -726,18 +908,18 @@
       "link": "https://calendar.app.google/XYVBUdw3YLYBhNuV6",
       "tiene_cita": true,
       "fecha": "2027-01-06",
-      "hora": "12:30pm",
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "hora": "10:30am",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "Primera hora confirmada"
     },
     {
       "nombre": "Alexa Webb",
       "link": "https://calendar.app.google/vspzeG2wRppzbyTv5",
-      "tiene_cita": false,
-      "fecha": null,
-      "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
-      "motivo": "No se encontraron horarios en los próximos meses revisados"
+      "tiene_cita": true,
+      "fecha": "2027-01-07",
+      "hora": "7:00am",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
+      "motivo": "Primera hora confirmada"
     },
     {
       "nombre": "Gary Hall",
@@ -745,7 +927,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -753,8 +935,8 @@
       "link": "https://calendar.app.google/rQhQB55eavN2GasC7",
       "tiene_cita": true,
       "fecha": "2027-01-06",
-      "hora": "2:30pm",
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "hora": "12:30pm",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "Primera hora confirmada"
     },
     {
@@ -762,27 +944,27 @@
       "link": "https://calendar.app.google/w5DmotEKmm1p78VE9",
       "tiene_cita": true,
       "fecha": "2027-01-06",
-      "hora": "9:30am",
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "hora": "7:30am",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "Primera hora confirmada"
     },
     {
       "nombre": "Jesse Sparks",
       "link": "https://calendar.app.google/fLFYM2zcWSofQBW17",
-      "tiene_cita": false,
-      "fecha": null,
-      "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
-      "motivo": "No se encontraron horarios en los próximos meses revisados"
+      "tiene_cita": true,
+      "fecha": "2027-01-07",
+      "hora": "5:30pm",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
+      "motivo": "Primera hora confirmada"
     },
     {
       "nombre": "Stephanie Webber",
       "link": "https://calendar.app.google/P4nTY8UFnj5JkQcc7",
-      "tiene_cita": false,
-      "fecha": null,
-      "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
-      "motivo": "No se encontraron horarios en los próximos meses revisados"
+      "tiene_cita": true,
+      "fecha": "2027-01-07",
+      "hora": "9:00am",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
+      "motivo": "Primera hora confirmada"
     },
     {
       "nombre": "Caroline Williams",
@@ -790,7 +972,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -798,8 +980,8 @@
       "link": "https://calendar.app.google/Mx3SeWcJymewMXrg7",
       "tiene_cita": true,
       "fecha": "2027-01-06",
-      "hora": "8:00pm",
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "hora": "6:00pm",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "Primera hora confirmada"
     },
     {
@@ -808,7 +990,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -817,7 +999,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -826,7 +1008,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -835,17 +1017,17 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "Sharon Elwell",
       "link": "https://calendar.app.google/ZdMXTbXdimzvKWT66",
-      "tiene_cita": true,
-      "fecha": "2027-01-06",
-      "hora": "12:00pm",
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
-      "motivo": "Primera hora confirmada"
+      "tiene_cita": false,
+      "fecha": null,
+      "hora": null,
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
+      "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "John Burgon",
@@ -853,7 +1035,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -871,7 +1053,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -880,7 +1062,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -889,7 +1071,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -898,7 +1080,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -916,7 +1098,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -925,7 +1107,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -934,17 +1116,17 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "Amy Chappell",
       "link": "https://calendar.app.google/AaGcALZuoVsUJFNFA",
-      "tiene_cita": false,
-      "fecha": null,
-      "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
-      "motivo": "No se encontraron horarios en los próximos meses revisados"
+      "tiene_cita": true,
+      "fecha": "2027-01-07",
+      "hora": "11:00am",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
+      "motivo": "Primera hora confirmada"
     },
     {
       "nombre": "Selena Miskin",
@@ -952,7 +1134,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -961,7 +1143,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -970,7 +1152,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -979,7 +1161,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -997,17 +1179,17 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "Sandra Hancock",
       "link": "https://calendar.app.google/8fCPKPkTcWjuUJEw7",
-      "tiene_cita": false,
-      "fecha": null,
-      "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
-      "motivo": "No se encontraron horarios en los próximos meses revisados"
+      "tiene_cita": true,
+      "fecha": "2027-01-07",
+      "hora": "12:00pm",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
+      "motivo": "Primera hora confirmada"
     },
     {
       "nombre": "Jason Christensen",
@@ -1015,17 +1197,17 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "Sister Alatini",
       "link": "https://calendar.app.google/H2DJURrJx4Zr2w866",
-      "tiene_cita": false,
-      "fecha": null,
-      "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
-      "motivo": "No se encontraron horarios en los próximos meses revisados"
+      "tiene_cita": true,
+      "fecha": "2026-12-31",
+      "hora": "8:00am",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
+      "motivo": "Primera hora confirmada"
     },
     {
       "nombre": "Helen Williamson",
@@ -1033,7 +1215,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1042,7 +1224,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1051,17 +1233,17 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "Henry Wheeler",
       "link": "https://calendar.app.google/CaKvTXKDfmkW2WcJ7",
-      "tiene_cita": false,
-      "fecha": null,
-      "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
-      "motivo": "No se encontraron horarios en los próximos meses revisados"
+      "tiene_cita": true,
+      "fecha": "2027-01-07",
+      "hora": "2:00pm",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
+      "motivo": "Primera hora confirmada"
     },
     {
       "nombre": "Anne Marie Coleman",
@@ -1069,7 +1251,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1087,7 +1269,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1096,7 +1278,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1105,7 +1287,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1114,7 +1296,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1122,8 +1304,8 @@
       "link": "https://calendar.app.google/hEfH7TJG7aJXDS5Z6",
       "tiene_cita": true,
       "fecha": "2027-01-06",
-      "hora": "6:00pm",
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "hora": "4:00pm",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "Primera hora confirmada"
     },
     {
@@ -1132,7 +1314,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1141,7 +1323,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1149,8 +1331,8 @@
       "link": "https://calendar.app.google/RFCXvjNaT11udhfKA",
       "tiene_cita": true,
       "fecha": "2027-01-06",
-      "hora": "9:30am",
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "hora": "7:30am",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "Primera hora confirmada"
     },
     {
@@ -1158,8 +1340,8 @@
       "link": "https://calendar.app.google/MDyu8RSTrG9Vtg4w6",
       "tiene_cita": true,
       "fecha": "2027-01-06",
-      "hora": "1:00pm",
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "hora": "11:00am",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "Primera hora confirmada"
     },
     {
@@ -1195,7 +1377,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1204,16 +1386,16 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "Bonnie Webber",
       "link": "https://calendar.app.google/mhTN11LcQqkXAbDr8",
       "tiene_cita": true,
-      "fecha": "2027-01-05",
-      "hora": "11:30am",
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "fecha": "2027-01-07",
+      "hora": "9:30am",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "Primera hora confirmada"
     },
     {
@@ -1222,7 +1404,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1230,8 +1412,8 @@
       "link": "https://calendar.app.google/KsVT2uLz1uZpsXXG6",
       "tiene_cita": true,
       "fecha": "2027-01-06",
-      "hora": "11:30am",
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "hora": "9:30am",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "Primera hora confirmada"
     },
     {
@@ -1240,7 +1422,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1257,18 +1439,18 @@
       "link": "https://calendar.app.google/dpDEPPrrRJUSju5c7",
       "tiene_cita": true,
       "fecha": "2027-01-27",
-      "hora": "5:10pm",
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "hora": "3:10pm",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "Primera hora confirmada"
     },
     {
       "nombre": "Elise Hall",
       "link": "https://calendar.app.google/GH9FgQEnUTtwunMu7",
-      "tiene_cita": false,
-      "fecha": null,
-      "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
-      "motivo": "No se encontraron horarios en los próximos meses revisados"
+      "tiene_cita": true,
+      "fecha": "2027-01-07",
+      "hora": "8:00am",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
+      "motivo": "Primera hora confirmada"
     },
     {
       "nombre": "Sister Evie Vaughn",
@@ -1284,8 +1466,8 @@
       "link": "https://calendar.app.google/vcpjUTPyaiMb8Bhf8",
       "tiene_cita": true,
       "fecha": "2027-01-06",
-      "hora": "11:30am",
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "hora": "9:30am",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "Primera hora confirmada"
     },
     {
@@ -1294,17 +1476,17 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "Sister Worthington",
       "link": "https://calendar.app.google/b2kbmBXjXN4sMwYMA",
-      "tiene_cita": false,
-      "fecha": null,
-      "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
-      "motivo": "No se encontraron horarios en los próximos meses revisados"
+      "tiene_cita": true,
+      "fecha": "2027-01-07",
+      "hora": "7:00am",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
+      "motivo": "Primera hora confirmada"
     },
     {
       "nombre": "Elder Sherwood",
@@ -1312,17 +1494,17 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "Eileen Squires",
       "link": "https://calendar.app.google/zUTP4F8azx8na1mz8",
-      "tiene_cita": false,
-      "fecha": null,
-      "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
-      "motivo": "No se encontraron horarios en los próximos meses revisados"
+      "tiene_cita": true,
+      "fecha": "2027-01-07",
+      "hora": "10:00am",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
+      "motivo": "Primera hora confirmada"
     },
     {
       "nombre": "Lisa Carver",
@@ -1330,7 +1512,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1339,7 +1521,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1348,7 +1530,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1366,7 +1548,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1375,7 +1557,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1383,8 +1565,8 @@
       "link": "https://calendar.app.google/dNrS3XFPfAr5T3Cu8",
       "tiene_cita": true,
       "fecha": "2027-01-06",
-      "hora": "10:00am",
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "hora": "8:00am",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "Primera hora confirmada"
     },
     {
@@ -1393,7 +1575,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1411,7 +1593,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1420,7 +1602,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1428,8 +1610,8 @@
       "link": "https://calendar.app.google/gpQ53R5bXqWjFhy4A",
       "tiene_cita": true,
       "fecha": "2027-01-06",
-      "hora": "9:30am",
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "hora": "7:30am",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "Primera hora confirmada"
     },
     {
@@ -1438,7 +1620,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1455,8 +1637,8 @@
       "link": "https://calendar.app.google/ZeHP9Mz8zPsjTeVv7",
       "tiene_cita": true,
       "fecha": "2027-02-10",
-      "hora": "6:30pm",
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "hora": "4:30pm",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "Primera hora confirmada"
     },
     {
@@ -1464,8 +1646,8 @@
       "link": "https://calendar.app.google/oDT1xUvxXpCzefTEA",
       "tiene_cita": true,
       "fecha": "2027-01-06",
-      "hora": "10:30am",
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "hora": "8:30am",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "Primera hora confirmada"
     },
     {
@@ -1474,7 +1656,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1482,26 +1664,26 @@
       "link": "https://calendar.app.google/FYpw1eBANsM8Xi7UA",
       "tiene_cita": true,
       "fecha": "2027-01-13",
-      "hora": "3:00pm",
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "hora": "1:00pm",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "Primera hora confirmada"
     },
     {
       "nombre": "Sister Williamson",
       "link": "https://calendar.app.google/pa7fJb3oMHZ6w2vZA",
-      "tiene_cita": false,
-      "fecha": null,
-      "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
-      "motivo": "No se encontraron horarios en los próximos meses revisados"
+      "tiene_cita": true,
+      "fecha": "2027-01-07",
+      "hora": "7:00am",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
+      "motivo": "Primera hora confirmada"
     },
     {
       "nombre": "Amber Hunter",
       "link": "https://calendar.app.google/pkHNEViKbjPU6Et97",
       "tiene_cita": true,
       "fecha": "2027-01-06",
-      "hora": "4:30pm",
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "hora": "3:00pm",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "Primera hora confirmada"
     },
     {
@@ -1509,8 +1691,8 @@
       "link": "https://calendar.app.google/4so8BR62KznpWNN97",
       "tiene_cita": true,
       "fecha": "2027-01-06",
-      "hora": "11:30am",
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "hora": "9:30am",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "Primera hora confirmada"
     },
     {
@@ -1519,7 +1701,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1528,7 +1710,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1537,7 +1719,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1546,7 +1728,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1555,7 +1737,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1564,7 +1746,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1572,8 +1754,8 @@
       "link": "https://calendar.app.google/io4LT8fvcCdeu3Lc7",
       "tiene_cita": true,
       "fecha": "2027-01-06",
-      "hora": "10:15am",
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "hora": "8:15am",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "Primera hora confirmada"
     },
     {
@@ -1581,8 +1763,8 @@
       "link": "https://calendar.app.google/Wg6Svz6GibqFkqdk9",
       "tiene_cita": true,
       "fecha": "2027-01-25",
-      "hora": "7:00am",
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "hora": "5:00am",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "Primera hora confirmada"
     },
     {
@@ -1600,7 +1782,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1609,7 +1791,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1617,8 +1799,8 @@
       "link": "https://calendar.app.google/N65bgafkQecdjuMN8",
       "tiene_cita": true,
       "fecha": "2027-01-13",
-      "hora": "12:30pm",
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "hora": "10:30am",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "Primera hora confirmada"
     },
     {
@@ -1627,7 +1809,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1636,7 +1818,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1644,8 +1826,8 @@
       "link": "https://calendar.app.google/M2GpVZsLPp1ZuMRJ7",
       "tiene_cita": true,
       "fecha": "2027-02-08",
-      "hora": "6:00pm",
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "hora": "4:00pm",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "Primera hora confirmada"
     },
     {
@@ -1671,8 +1853,8 @@
       "link": "https://calendar.app.google/tzLWUQirmcsvt7d67",
       "tiene_cita": true,
       "fecha": "2027-01-06",
-      "hora": "9:15am",
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "hora": "7:15am",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "Primera hora confirmada"
     },
     {
@@ -1681,7 +1863,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1690,7 +1872,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1698,8 +1880,8 @@
       "link": "https://calendar.app.google/rePzcupnJmGbNoVFA",
       "tiene_cita": true,
       "fecha": "2027-01-06",
-      "hora": "11:00am",
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "hora": "9:00am",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "Primera hora confirmada"
     },
     {
@@ -1717,7 +1899,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1725,18 +1907,18 @@
       "link": "https://calendar.app.google/1xXaer7QGpHAeNZL6",
       "tiene_cita": true,
       "fecha": "2027-01-06",
-      "hora": "2:30pm",
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "hora": "12:30pm",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "Primera hora confirmada"
     },
     {
       "nombre": "Kristen Matley",
       "link": "https://calendar.app.google/fWoBfwyx8XG2XCKe9",
-      "tiene_cita": false,
-      "fecha": null,
-      "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
-      "motivo": "No se encontraron horarios en los próximos meses revisados"
+      "tiene_cita": true,
+      "fecha": "2027-01-07",
+      "hora": "9:30am",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
+      "motivo": "Primera hora confirmada"
     },
     {
       "nombre": "Elder Mckeon",
@@ -1744,7 +1926,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1752,8 +1934,8 @@
       "link": "https://calendar.app.google/sqWCwDL5AZtX6mf36",
       "tiene_cita": true,
       "fecha": "2027-01-06",
-      "hora": "11:00am",
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "hora": "9:00am",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "Primera hora confirmada"
     },
     {
@@ -1762,7 +1944,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1771,7 +1953,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1780,7 +1962,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1789,7 +1971,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1797,8 +1979,8 @@
       "link": "https://calendar.app.google/gLE3maqTmjmfXNUAA",
       "tiene_cita": true,
       "fecha": "2027-01-06",
-      "hora": "1:00pm",
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "hora": "11:00am",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "Primera hora confirmada"
     },
     {
@@ -1806,8 +1988,8 @@
       "link": "https://calendar.app.google/XwaZg3Z8KEPNVZye6",
       "tiene_cita": true,
       "fecha": "2027-01-13",
-      "hora": "10:00am",
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "hora": "8:00am",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "Primera hora confirmada"
     },
     {
@@ -1816,17 +1998,17 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "Sister Thompson",
       "link": "https://calendar.app.google/AFf3Deo8pu8rEZ1N6",
-      "tiene_cita": false,
-      "fecha": null,
-      "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
-      "motivo": "No se encontraron horarios en los próximos meses revisados"
+      "tiene_cita": true,
+      "fecha": "2027-01-07",
+      "hora": "8:00am",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
+      "motivo": "Primera hora confirmada"
     },
     {
       "nombre": "Christina Smith",
@@ -1843,7 +2025,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1852,7 +2034,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1861,7 +2043,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1870,7 +2052,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1879,7 +2061,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1897,7 +2079,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1905,8 +2087,8 @@
       "link": "https://calendar.app.google/ThMYvw7yZJjsJdgGA",
       "tiene_cita": true,
       "fecha": "2027-01-06",
-      "hora": "11:30am",
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "hora": "9:30am",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "Primera hora confirmada"
     },
     {
@@ -1915,7 +2097,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1924,7 +2106,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1933,7 +2115,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1942,7 +2124,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1951,17 +2133,17 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "Annika Huff",
       "link": "https://calendar.app.google/e8xdXqh7hf2UTykd7",
-      "tiene_cita": false,
-      "fecha": null,
-      "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
-      "motivo": "No se encontraron horarios en los próximos meses revisados"
+      "tiene_cita": true,
+      "fecha": "2027-01-07",
+      "hora": "11:00am",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
+      "motivo": "Primera hora confirmada"
     },
     {
       "nombre": "Jamison Gillies",
@@ -1969,18 +2151,18 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "Sterling Ingram",
       "link": "https://calendar.app.google/mh5deXgNnrJkwyDz9",
-      "tiene_cita": false,
-      "fecha": null,
-      "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
-      "motivo": "No se encontraron horarios en los próximos meses revisados"
+      "tiene_cita": true,
+      "fecha": "2027-01-07",
+      "hora": "12:00pm",
+      "zona_horaria": "(GMT-07:00) Mountain Standard Time - Phoenix",
+      "motivo": "Primera hora confirmada"
     }
   ],
-  "actualizado": "2026-12-31T00:16:41.662Z"
+  "actualizado": "2026-12-31T07:10:02.107Z"
 }
