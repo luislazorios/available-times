@@ -1,260 +1,239 @@
 {
   "personas": [
     {
-      "nombre": "Matt Richards",
-      "link": "https://calendar.app.google/yFdHnFNgajEpnNx87",
-      "fecha": "2027-01-05",
-      "hora": "10:00pm",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
-    },
-    {
       "nombre": "Bonnie Webber",
       "link": "https://calendar.app.google/mhTN11LcQqkXAbDr8",
       "fecha": "2027-01-05",
       "hora": "11:30am",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto"
     },
     {
       "nombre": "Barbara Martin",
       "link": "https://calendar.app.google/gLE3maqTmjmfXNUAA",
       "fecha": "2027-01-06",
       "hora": "1:00pm",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto"
     },
     {
       "nombre": "Leslie Thomas",
       "link": "https://calendar.app.google/MDyu8RSTrG9Vtg4w6",
       "fecha": "2027-01-06",
       "hora": "1:00pm",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto"
     },
     {
       "nombre": "Aryah Sutton",
       "link": "https://calendar.app.google/dNrS3XFPfAr5T3Cu8",
       "fecha": "2027-01-06",
       "hora": "10:00am",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto"
     },
     {
       "nombre": "Teresa Walker",
       "link": "https://calendar.app.google/io4LT8fvcCdeu3Lc7",
       "fecha": "2027-01-06",
       "hora": "10:15am",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto"
     },
     {
       "nombre": "Alyse Collins",
       "link": "https://calendar.app.google/oDT1xUvxXpCzefTEA",
       "fecha": "2027-01-06",
       "hora": "10:30am",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto"
     },
     {
       "nombre": "Ann Fenton",
       "link": "https://calendar.app.google/rePzcupnJmGbNoVFA",
       "fecha": "2027-01-06",
       "hora": "11:00am",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto"
     },
     {
       "nombre": "Ralph C Lewis",
       "link": "https://calendar.app.google/sqWCwDL5AZtX6mf36",
       "fecha": "2027-01-06",
       "hora": "11:00am",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto"
     },
     {
       "nombre": "Aaron Hill",
       "link": "https://calendar.app.google/vcpjUTPyaiMb8Bhf8",
       "fecha": "2027-01-06",
       "hora": "11:30am",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto"
     },
     {
       "nombre": "Elder Hyrum Scott",
       "link": "https://calendar.app.google/KsVT2uLz1uZpsXXG6",
       "fecha": "2027-01-06",
       "hora": "11:30am",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto"
     },
     {
       "nombre": "Jenny Draper",
       "link": "https://calendar.app.google/ThMYvw7yZJjsJdgGA",
       "fecha": "2027-01-06",
       "hora": "11:30am",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto"
     },
     {
       "nombre": "Sister Clark",
       "link": "https://calendar.app.google/4so8BR62KznpWNN97",
       "fecha": "2027-01-06",
       "hora": "11:30am",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto"
     },
     {
       "nombre": "Sharon Elwell",
       "link": "https://calendar.app.google/ZdMXTbXdimzvKWT66",
       "fecha": "2027-01-06",
       "hora": "12:00pm",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
-    },
-    {
-      "nombre": "Sister Randall",
-      "link": "https://calendar.app.google/aaWciAnGnjYJp98r7",
-      "fecha": "2027-01-06",
-      "hora": "12:00pm",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto"
     },
     {
       "nombre": "Brent Baugh",
       "link": "https://calendar.app.google/XYVBUdw3YLYBhNuV6",
       "fecha": "2027-01-06",
       "hora": "12:30pm",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
-    },
-    {
-      "nombre": "Elder Mckeon",
-      "link": "https://calendar.app.google/FJV1FPretpkqwQT87",
-      "fecha": "2027-01-06",
-      "hora": "2:30pm",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto"
     },
     {
       "nombre": "Kim Wheeler",
       "link": "https://calendar.app.google/rQhQB55eavN2GasC7",
       "fecha": "2027-01-06",
       "hora": "2:30pm",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto"
     },
     {
       "nombre": "Kim Wheeler",
       "link": "https://calendar.app.google/1xXaer7QGpHAeNZL6",
       "fecha": "2027-01-06",
       "hora": "2:30pm",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto"
     },
     {
       "nombre": "Sister Raskey",
       "link": "https://calendar.app.google/dSquAApaiQurGWTc8",
       "fecha": "2027-01-06",
       "hora": "3:00pm",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto"
     },
     {
       "nombre": "Sister Wright",
       "link": "https://calendar.app.google/qb7qGDVd39K6ptQe8",
       "fecha": "2027-01-06",
       "hora": "4:00pm",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto"
     },
     {
       "nombre": "Amber Hunter",
       "link": "https://calendar.app.google/pkHNEViKbjPU6Et97",
       "fecha": "2027-01-06",
       "hora": "4:30pm",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto"
     },
     {
       "nombre": "Emily Felix",
       "link": "https://calendar.app.google/hEfH7TJG7aJXDS5Z6",
       "fecha": "2027-01-06",
       "hora": "6:00pm",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto"
     },
     {
       "nombre": "Margo Aston",
       "link": "https://calendar.app.google/Mx3SeWcJymewMXrg7",
       "fecha": "2027-01-06",
       "hora": "8:00pm",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto"
     },
     {
       "nombre": "Reed Blau",
       "link": "https://calendar.app.google/tzLWUQirmcsvt7d67",
       "fecha": "2027-01-06",
       "hora": "9:15am",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto"
     },
     {
       "nombre": "Elder Sungalu",
       "link": "https://calendar.app.google/RFCXvjNaT11udhfKA",
       "fecha": "2027-01-06",
       "hora": "9:30am",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto"
     },
     {
       "nombre": "John Merrell",
       "link": "https://calendar.app.google/w5DmotEKmm1p78VE9",
       "fecha": "2027-01-06",
       "hora": "9:30am",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto"
     },
     {
       "nombre": "Kay Merrell",
       "link": "https://calendar.app.google/gpQ53R5bXqWjFhy4A",
       "fecha": "2027-01-06",
       "hora": "9:30am",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto"
     },
     {
       "nombre": "Erica Taney",
       "link": "https://calendar.app.google/XwaZg3Z8KEPNVZye6",
       "fecha": "2027-01-13",
       "hora": "10:00am",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto"
     },
     {
       "nombre": "Raegan Monson",
       "link": "https://calendar.app.google/nzYcDnt7TtuzjUqi6",
       "fecha": "2027-01-13",
       "hora": "10:45am",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto"
     },
     {
       "nombre": "Laurie Atanasio",
       "link": "https://calendar.app.google/N65bgafkQecdjuMN8",
       "fecha": "2027-01-13",
       "hora": "12:30pm",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto"
     },
     {
       "nombre": "Richard Young",
       "link": "https://calendar.app.google/FYpw1eBANsM8Xi7UA",
       "fecha": "2027-01-13",
       "hora": "3:00pm",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto"
     },
     {
       "nombre": "Johnny Johnson",
       "link": "https://calendar.app.google/Wg6Svz6GibqFkqdk9",
       "fecha": "2027-01-25",
       "hora": "7:00am",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto"
     },
     {
       "nombre": "Lucas Kraude",
       "link": "https://calendar.app.google/dpDEPPrrRJUSju5c7",
       "fecha": "2027-01-27",
       "hora": "5:10pm",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto"
     },
     {
       "nombre": "Ashley Haslam",
       "link": "https://calendar.app.google/M2GpVZsLPp1ZuMRJ7",
       "fecha": "2027-02-08",
       "hora": "6:00pm",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto"
     },
     {
       "nombre": "Cheryl Rosenberg",
       "link": "https://calendar.app.google/ZeHP9Mz8zPsjTeVv7",
       "fecha": "2027-02-10",
       "hora": "6:30pm",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York"
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto"
     }
   ],
   "revisados": 194,
-  "total_disponibles": 36,
+  "total_disponibles": 33,
   "detalle": [
     {
       "nombre": "Emma Peterson",
@@ -271,7 +250,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -280,7 +259,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -289,7 +268,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -298,7 +277,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -307,7 +286,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -316,7 +295,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -334,7 +313,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -343,7 +322,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -352,7 +331,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -361,7 +340,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -370,7 +349,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -379,7 +358,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -388,7 +367,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -397,7 +376,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -406,7 +385,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -433,7 +412,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -442,7 +421,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -451,17 +430,17 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "Matt Richards",
       "link": "https://calendar.app.google/yFdHnFNgajEpnNx87",
-      "tiene_cita": true,
-      "fecha": "2027-01-05",
-      "hora": "10:00pm",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
-      "motivo": "Primera hora confirmada"
+      "tiene_cita": false,
+      "fecha": null,
+      "hora": null,
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "Elizabeth Martinez",
@@ -469,7 +448,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -487,7 +466,7 @@
       "tiene_cita": true,
       "fecha": "2027-01-06",
       "hora": "4:00pm",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "Primera hora confirmada"
     },
     {
@@ -496,7 +475,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -514,7 +493,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -523,7 +502,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -532,7 +511,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -541,7 +520,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -577,7 +556,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -595,7 +574,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -604,7 +583,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -613,7 +592,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -622,7 +601,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -631,7 +610,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -640,7 +619,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -649,7 +628,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -658,7 +637,7 @@
       "tiene_cita": true,
       "fecha": "2027-01-13",
       "hora": "10:45am",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "Primera hora confirmada"
     },
     {
@@ -667,7 +646,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -676,7 +655,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -685,7 +664,7 @@
       "tiene_cita": true,
       "fecha": "2027-01-06",
       "hora": "3:00pm",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "Primera hora confirmada"
     },
     {
@@ -694,7 +673,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -703,7 +682,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -712,7 +691,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -721,7 +700,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -730,7 +709,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -739,7 +718,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -748,7 +727,7 @@
       "tiene_cita": true,
       "fecha": "2027-01-06",
       "hora": "12:30pm",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "Primera hora confirmada"
     },
     {
@@ -757,7 +736,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -766,7 +745,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -775,7 +754,7 @@
       "tiene_cita": true,
       "fecha": "2027-01-06",
       "hora": "2:30pm",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "Primera hora confirmada"
     },
     {
@@ -784,7 +763,7 @@
       "tiene_cita": true,
       "fecha": "2027-01-06",
       "hora": "9:30am",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "Primera hora confirmada"
     },
     {
@@ -793,7 +772,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -802,7 +781,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -811,7 +790,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -820,7 +799,7 @@
       "tiene_cita": true,
       "fecha": "2027-01-06",
       "hora": "8:00pm",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "Primera hora confirmada"
     },
     {
@@ -829,7 +808,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -838,7 +817,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -847,7 +826,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -856,7 +835,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -865,7 +844,7 @@
       "tiene_cita": true,
       "fecha": "2027-01-06",
       "hora": "12:00pm",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "Primera hora confirmada"
     },
     {
@@ -874,7 +853,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -892,7 +871,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -901,7 +880,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -910,7 +889,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -919,7 +898,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -937,7 +916,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -946,7 +925,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -955,7 +934,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -964,7 +943,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -973,7 +952,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -982,7 +961,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -991,7 +970,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1000,7 +979,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1018,7 +997,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1027,7 +1006,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1036,7 +1015,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1045,7 +1024,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1054,7 +1033,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1063,7 +1042,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1072,7 +1051,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1081,7 +1060,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1090,7 +1069,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1108,7 +1087,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1117,7 +1096,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1126,7 +1105,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1135,7 +1114,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1144,7 +1123,7 @@
       "tiene_cita": true,
       "fecha": "2027-01-06",
       "hora": "6:00pm",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "Primera hora confirmada"
     },
     {
@@ -1153,7 +1132,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1162,7 +1141,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1171,7 +1150,7 @@
       "tiene_cita": true,
       "fecha": "2027-01-06",
       "hora": "9:30am",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "Primera hora confirmada"
     },
     {
@@ -1180,7 +1159,7 @@
       "tiene_cita": true,
       "fecha": "2027-01-06",
       "hora": "1:00pm",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "Primera hora confirmada"
     },
     {
@@ -1216,7 +1195,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1225,7 +1204,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1234,7 +1213,7 @@
       "tiene_cita": true,
       "fecha": "2027-01-05",
       "hora": "11:30am",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "Primera hora confirmada"
     },
     {
@@ -1243,7 +1222,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1252,7 +1231,7 @@
       "tiene_cita": true,
       "fecha": "2027-01-06",
       "hora": "11:30am",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "Primera hora confirmada"
     },
     {
@@ -1261,7 +1240,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1279,7 +1258,7 @@
       "tiene_cita": true,
       "fecha": "2027-01-27",
       "hora": "5:10pm",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "Primera hora confirmada"
     },
     {
@@ -1288,7 +1267,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1306,7 +1285,7 @@
       "tiene_cita": true,
       "fecha": "2027-01-06",
       "hora": "11:30am",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "Primera hora confirmada"
     },
     {
@@ -1315,7 +1294,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1324,7 +1303,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1333,7 +1312,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1342,7 +1321,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1351,7 +1330,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1360,7 +1339,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1369,7 +1348,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1387,7 +1366,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1396,7 +1375,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1405,7 +1384,7 @@
       "tiene_cita": true,
       "fecha": "2027-01-06",
       "hora": "10:00am",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "Primera hora confirmada"
     },
     {
@@ -1414,7 +1393,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1432,7 +1411,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1441,7 +1420,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1450,7 +1429,7 @@
       "tiene_cita": true,
       "fecha": "2027-01-06",
       "hora": "9:30am",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "Primera hora confirmada"
     },
     {
@@ -1459,7 +1438,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1477,7 +1456,7 @@
       "tiene_cita": true,
       "fecha": "2027-02-10",
       "hora": "6:30pm",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "Primera hora confirmada"
     },
     {
@@ -1486,7 +1465,7 @@
       "tiene_cita": true,
       "fecha": "2027-01-06",
       "hora": "10:30am",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "Primera hora confirmada"
     },
     {
@@ -1495,7 +1474,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1504,7 +1483,7 @@
       "tiene_cita": true,
       "fecha": "2027-01-13",
       "hora": "3:00pm",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "Primera hora confirmada"
     },
     {
@@ -1513,7 +1492,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1522,7 +1501,7 @@
       "tiene_cita": true,
       "fecha": "2027-01-06",
       "hora": "4:30pm",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "Primera hora confirmada"
     },
     {
@@ -1531,7 +1510,7 @@
       "tiene_cita": true,
       "fecha": "2027-01-06",
       "hora": "11:30am",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "Primera hora confirmada"
     },
     {
@@ -1540,7 +1519,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1549,17 +1528,17 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "Sister Randall",
       "link": "https://calendar.app.google/aaWciAnGnjYJp98r7",
-      "tiene_cita": true,
-      "fecha": "2027-01-06",
-      "hora": "12:00pm",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
-      "motivo": "Primera hora confirmada"
+      "tiene_cita": false,
+      "fecha": null,
+      "hora": null,
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "Sister Crook",
@@ -1567,7 +1546,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1576,7 +1555,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1585,7 +1564,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1594,7 +1573,7 @@
       "tiene_cita": true,
       "fecha": "2027-01-06",
       "hora": "10:15am",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "Primera hora confirmada"
     },
     {
@@ -1603,7 +1582,7 @@
       "tiene_cita": true,
       "fecha": "2027-01-25",
       "hora": "7:00am",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "Primera hora confirmada"
     },
     {
@@ -1621,7 +1600,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1630,7 +1609,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1639,7 +1618,7 @@
       "tiene_cita": true,
       "fecha": "2027-01-13",
       "hora": "12:30pm",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "Primera hora confirmada"
     },
     {
@@ -1648,7 +1627,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1657,7 +1636,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1666,7 +1645,7 @@
       "tiene_cita": true,
       "fecha": "2027-02-08",
       "hora": "6:00pm",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "Primera hora confirmada"
     },
     {
@@ -1693,7 +1672,7 @@
       "tiene_cita": true,
       "fecha": "2027-01-06",
       "hora": "9:15am",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "Primera hora confirmada"
     },
     {
@@ -1702,7 +1681,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1711,7 +1690,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1720,7 +1699,7 @@
       "tiene_cita": true,
       "fecha": "2027-01-06",
       "hora": "11:00am",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "Primera hora confirmada"
     },
     {
@@ -1738,7 +1717,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1747,7 +1726,7 @@
       "tiene_cita": true,
       "fecha": "2027-01-06",
       "hora": "2:30pm",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "Primera hora confirmada"
     },
     {
@@ -1756,17 +1735,17 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "Elder Mckeon",
       "link": "https://calendar.app.google/FJV1FPretpkqwQT87",
-      "tiene_cita": true,
-      "fecha": "2027-01-06",
-      "hora": "2:30pm",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
-      "motivo": "Primera hora confirmada"
+      "tiene_cita": false,
+      "fecha": null,
+      "hora": null,
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
+      "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
       "nombre": "Ralph C Lewis",
@@ -1774,7 +1753,7 @@
       "tiene_cita": true,
       "fecha": "2027-01-06",
       "hora": "11:00am",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "Primera hora confirmada"
     },
     {
@@ -1783,7 +1762,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1792,7 +1771,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1801,7 +1780,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1810,7 +1789,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1819,7 +1798,7 @@
       "tiene_cita": true,
       "fecha": "2027-01-06",
       "hora": "1:00pm",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "Primera hora confirmada"
     },
     {
@@ -1828,7 +1807,7 @@
       "tiene_cita": true,
       "fecha": "2027-01-13",
       "hora": "10:00am",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "Primera hora confirmada"
     },
     {
@@ -1837,7 +1816,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1846,7 +1825,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1864,7 +1843,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1873,7 +1852,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1882,7 +1861,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1891,7 +1870,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1900,7 +1879,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1918,7 +1897,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1927,7 +1906,7 @@
       "tiene_cita": true,
       "fecha": "2027-01-06",
       "hora": "11:30am",
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "Primera hora confirmada"
     },
     {
@@ -1936,7 +1915,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1945,7 +1924,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1954,7 +1933,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1963,7 +1942,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1972,7 +1951,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1981,7 +1960,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1990,7 +1969,7 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     },
     {
@@ -1999,9 +1978,9 @@
       "tiene_cita": false,
       "fecha": null,
       "hora": null,
-      "zona_horaria": "(GMT-05:00) Eastern Time - New York",
+      "zona_horaria": "(GMT-05:00) Eastern Time - Toronto",
       "motivo": "No se encontraron horarios en los próximos meses revisados"
     }
   ],
-  "actualizado": "2026-12-30T18:46:37.897Z"
+  "actualizado": "2026-12-31T00:16:41.662Z"
 }
